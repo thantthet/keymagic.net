@@ -21,6 +21,9 @@ Add keyboards, set hotkeys, view and print layouts, and turn keyboards off or re
 #### [Troubleshooting](/docs/troubleshooting)
 What to do when KeyMagic doesn't appear, doesn't type, or types wrong text.
 
+#### [Is My Download Genuine?](/docs/verifying-downloads)
+Where to download KeyMagic safely, and how to check that a copy is signed by us.
+
 ## Using KeyMagic
 
 #### [Direct and Composition Mode on macOS](/docs/direct-mode-macos)

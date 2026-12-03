@@ -1,3 +1,5 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.downloads_text[lang] | default: site.data.downloads_text.en -%}
 <div class="section-title">
   <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">KeyMagic 3</h2>
 </div>
@@ -6,25 +8,31 @@
   {% for platform in site.data.downloads.keymagic_3.platforms %}
   <div class="download-card animate delay-{{ forloop.index }}" style="border-color: var(--accent-color); background: rgba(14, 165, 233, 0.02);">
     <div class="platform-icon" style="color: var(--accent-color);"><i class="{{ platform.icon }}"></i></div>
-    <div class="platform-name">KeyMagic 3 for {{ platform.name }}</div>
+    <div class="platform-name">{{ t.platform_name | replace: "%platform%", platform.name }}</div>
     <div class="platform-version">{{ site.data.downloads.keymagic_3.version }}</div>
-    <a href="{{ site.data.downloads.keymagic_3.url }}" class="btn btn-primary">Download</a>
+    <a href="{{ site.data.downloads.keymagic_3.url }}" class="btn btn-primary">{{ t.download }}</a>
   </div>
   {% endfor %}
 </div>
 
-<p style="margin: -2.5rem 0 4rem; color: var(--text-secondary);">
-  New to KeyMagic? Follow the <a href="/docs/installation" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">installation guide</a> for your system, then <a href="/docs/getting-started" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">turn KeyMagic on</a>.
+<p class="downloads-intro" style="margin: -2.5rem 0 4rem; color: var(--text-secondary);">
+  {%- capture install_url %}{{ t.prefix }}/docs/installation{% endcapture -%}
+  {%- capture start_url %}{{ t.prefix }}/docs/getting-started{% endcapture -%}
+  {{ t.new_to | replace: "%install%", install_url | replace: "%start%", start_url }}
+  {%- capture verify_url %}{{ t.prefix }}/docs/verifying-downloads{% endcapture %}
+  <span class="signed-note"><i class="fas fa-shield-alt" aria-hidden="true"></i> {{ t.signed_note | replace: "%verify%", verify_url }}</span>
 </p>
+<style>.downloads-intro .signed-note { display: block; margin-top: 0.75rem; }</style>
+<style>.downloads-intro .inline-link { color: var(--accent-color); text-decoration: none; font-weight: 600; }</style>
 
 <div class="section-title">
-  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">Create Your Own Keyboard</h2>
+  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">{{ t.create_heading }}</h2>
 </div>
 
 <div style="background: var(--surface-color); border: 1px solid var(--surface-border); border-radius: 20px; padding: 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
   <div style="flex: 1; min-width: 300px;">
-    <h3 class="mono">Built into KeyMagic 3</h3>
-    <p style="color: var(--text-secondary); margin-top: 1rem;">You don't need a separate editor. Open KeyMagic, go to Create Keyboard, and open a keyboard script (.kms) or start from a template. KeyMagic compiles it each time you save, lets you try it as you type, and adds it to your keyboards in one click.</p>
+    <h3 class="mono">{{ t.create_title }}</h3>
+    <p style="color: var(--text-secondary); margin-top: 1rem;">{{ t.create_body }}</p>
   </div>
-  <a href="/docs/kms-to-km2-conversion" class="btn btn-primary">Read the Guide</a>
+  <a href="{{ t.prefix }}/docs/kms-to-km2-conversion" class="btn btn-primary">{{ t.create_button }}</a>
 </div>

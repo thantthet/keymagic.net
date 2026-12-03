@@ -37,13 +37,13 @@
         KeyMagic
       </a>
       <ul class="nav-links">
-        <li><a href="/downloads" class="{% if page.url contains '/downloads' %}nav-active{% endif %}">Downloads</a></li>
+        <li><a href="{% if page.lang == 'my' %}/my/downloads{% else %}/downloads{% endif %}" class="{% if page.url contains '/downloads' %}nav-active{% endif %}">Downloads</a></li>
         <li><a href="/keyboards" class="{% if page.url contains '/keyboards' %}nav-active{% endif %}">Keyboards</a></li>
         <li><a href="{% if page.lang == 'my' %}/my/docs{% else %}/docs{% endif %}" class="{% if page.url contains '/docs' %}nav-active{% endif %}">Docs</a></li>
         <li><a href="{% if page.lang == 'my' %}/my/faq{% else %}/faq{% endif %}" class="{% if page.url contains '/faq' %}nav-active{% endif %}">FAQ</a></li>
         <li><a href="https://github.com/thantthet/keymagic-3/issues" class="{% if page.url == '/report/' %}nav-active{% endif %}">Report</a></li>
       </ul>
-      <a href="/downloads" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Get Started</a>
+      <a href="{% if page.lang == 'my' %}/my/downloads{% else %}/downloads{% endif %}" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Get Started</a>
     </nav>
   </header>
 

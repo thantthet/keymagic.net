@@ -1,0 +1,20 @@
+en:
+  prefix: ""
+  platform_name: "KeyMagic 3 for %platform%"
+  download: Download
+  new_to: 'New to KeyMagic? Follow the <a href="%install%" class="inline-link">installation guide</a> for your system, then <a href="%start%" class="inline-link">turn KeyMagic on</a>.'
+  signed_note: 'Every release is digitally signed. Only install KeyMagic from this page or GitHub, and <a href="%verify%" class="inline-link">check that your copy is genuine</a>.'
+  create_heading: Create Your Own Keyboard
+  create_title: Built into KeyMagic 3
+  create_body: "You don't need a separate editor. Open KeyMagic, go to Create Keyboard, and open a keyboard script (.kms) or start from a template. KeyMagic compiles it each time you save, lets you try it as you type, and adds it to your keyboards in one click."
+  create_button: Read the Guide
+my:
+  prefix: /my
+  platform_name: "%platform% အတွက် KeyMagic 3"
+  download: ဒေါင်းလုဒ်လုပ်ရန်
+  new_to: 'KeyMagic ကို စတင်အသုံးပြုသူလား။ သင့်စနစ်အတွက် <a href="%install%" class="inline-link">ထည့်သွင်းတပ်ဆင်ခြင်း လမ်းညွှန်</a> အတိုင်း လုပ်ဆောင်ပြီးနောက် <a href="%start%" class="inline-link">KeyMagic ကို ဖွင့်ပါ</a>။'
+  signed_note: 'ထုတ်ဝေမှုတိုင်းတွင် ဒစ်ဂျစ်တယ်လက်မှတ် ထည့်သွင်းထားပါသည်။ KeyMagic ကို ဤစာမျက်နှာ သို့မဟုတ် GitHub မှသာ ထည့်သွင်းပြီး <a href="%verify%" class="inline-link">သင့်ဖိုင်သည် အစစ်အမှန်ဖြစ်ကြောင်း စစ်ဆေးပါ</a>။'
+  create_heading: သင့်ကိုယ်ပိုင် ကီးဘုတ် ဖန်တီးပါ
+  create_title: KeyMagic 3 တွင် တစ်ပါတည်း ပါဝင်ပြီးဖြစ်သည်
+  create_body: "သီးခြား editor တစ်ခု မလိုအပ်ပါ။ KeyMagic ကို ဖွင့်ပြီး Create Keyboard သို့ သွားကာ ကီးဘုတ် script (.kms) ကို ဖွင့်ပါ သို့မဟုတ် နမူနာပုံစံတစ်ခုမှ စတင်ပါ။ သင် သိမ်းဆည်းသည့်အခါတိုင်း KeyMagic က compile လုပ်ပေးကာ စာရိုက်ရင်း တစ်ခါတည်း စမ်းသပ်နိုင်ပြီး ကလစ်တစ်ချက်နှိပ်ရုံဖြင့် သင့်ကီးဘုတ်များထဲသို့ ထည့်သွင်းပေးပါသည်။"
+  create_button: လမ်းညွှန် ဖတ်ရှုရန်
