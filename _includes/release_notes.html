@@ -1,0 +1,15 @@
+{%- comment -%}
+  One release's notes. Pass release= (an entry of site.data.releases.releases).
+  Burmese pages use a translation from _data/release_notes_my.yml when there
+  is one for that tag, and otherwise say the notes are in English.
+{%- endcomment -%}
+{%- assign rn_lang = page.lang | default: "en" -%}
+{%- assign rn_t = site.data.downloads_text[rn_lang] | default: site.data.downloads_text.en -%}
+{%- assign rn_translation = nil -%}
+{%- if rn_lang == "my" and site.data.release_notes_my -%}{%- assign rn_translation = site.data.release_notes_my[include.release.tag] -%}{%- endif -%}
+{%- if rn_translation -%}
+<div class="release-notes-body">{{ rn_translation | markdownify }}</div>
+{%- else -%}
+{%- if rn_lang != "en" -%}<p class="release-notes-lang" lang="{{ rn_lang }}">{{ rn_t.notes_in_english }}</p>{%- endif -%}
+<div class="release-notes-body" lang="en">{{ include.release.notes_html }}</div>
+{%- endif -%}

@@ -1,0 +1,385 @@
+{
+  "repository": "https://github.com/thantthet/keymagic-3",
+  "releases": [
+    {
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "title": "KeyMagic 3 is out of beta 🎉",
+      "date": "2026-12-03T09:42:28Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v1.0.0",
+      "notes_html": "<p>Version 1.0 brings a redesigned KeyMagic app on every system, and KeyMagic now checks for updates by itself.</p>\n<p><strong>All Platforms</strong></p>\n<ul>\n<li><strong>A redesigned KeyMagic app</strong>\n<ul>\n<li>Keyboards are a list with a detail pane that shows each keyboard's hotkey as key caps, its layout and its file. A Try it field lets you type with a keyboard without switching input sources.</li>\n<li>A full-width layout view, a pop-out layout window, and printing a layout or saving it as a PDF.</li>\n<li>Settings is one page of grouped sections.</li>\n<li>Create Keyboard opens around a script: drop a .kms file on the page, or start from a template. The format guide is one click away.</li>\n<li>The About page links to the setup guide, the website, the source code, the issue tracker and the format guide.</li>\n<li>A new guide to turning KeyMagic on as an input method, with pictures for each system.</li>\n<li>New Add Keyboards, Add an App, hotkey and update windows. Confirmations such as removing a keyboard use the system's own alerts.</li>\n<li>The app follows the system's light or dark appearance.</li>\n</ul>\n</li>\n<li><strong>Automatic update checks</strong>\n<ul>\n<li>KeyMagic checks for a new version once a day, even when the app is closed, and shows a window only when there is one. Turn it off under Settings → Check for updates automatically.</li>\n</ul>\n</li>\n</ul>\n<p><strong>macOS</strong></p>\n<ul>\n<li>The input method setup window is redesigned.</li>\n<li>The input method leaves keys alone in the KeyMagic app, so the Try it field types with the keyboard you're trying.</li>\n</ul>\n<p><strong>Windows</strong></p>\n<ul>\n<li>The window uses Mica behind the title bar and sidebar on Windows 11.</li>\n<li>The tray icon's keyboard preview is redesigned on acrylic. It is sharp on high-DPI screens and stays above the taskbar.</li>\n</ul>\n<p><strong>Linux</strong></p>\n<ul>\n<li>The setup steps match GNOME's Add Input Source dialog.</li>\n<li>The .deb package installs its files owned by root.</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-1.0.0-1.aarch64.rpm",
+          "size": 5634080,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/keymagic3-1.0.0-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-1.0.0-1.x86_64.rpm",
+          "size": 4710596,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/keymagic3-1.0.0-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-1.0.0.dmg",
+          "size": 9779131,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/KeyMagic3-1.0.0.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-1.0.0.exe",
+          "size": 7469760,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/KeyMagic3-Setup-1.0.0.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_1.0.0_amd64.deb",
+          "size": 4441390,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/keymagic3_1.0.0_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_1.0.0_arm64.deb",
+          "size": 4841150,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.0.0/keymagic3_1.0.0_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.12",
+      "version": "0.0.12",
+      "title": null,
+      "date": "2026-11-30T13:04:18Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.12",
+      "notes_html": "<p><strong>All Platforms</strong></p>\n<ul>\n<li>Space now goes straight to the app, the same as in KeyMagic 2, unless a keyboard rule uses it. This fixes spaces disappearing in some apps, such as Subtitle Edit 5, and the Space play/pause shortcut in Subtitle Edit 4. (<a href=\"https://github.com/thantthet/keymagic-3/issues/18\">#18</a>)</li>\n<li>ZawCode now uses a zero-width non-joiner (U+200C) as the placeholder before reordered vowels such as ေ, the same as Pyidaungsu and MyanSan. The old placeholder was dropped by Subtitle Edit or stripped by Notion, which broke reordering and lost characters such as the asat. (<a href=\"https://github.com/thantthet/keymagic-3/issues/18\">#18</a>)</li>\n</ul>\n<p><strong>macOS</strong></p>\n<ul>\n<li>Direct mode is now the default for all apps, the same as on Windows. Text is replaced in place instead of shown as an underlined composition.\n<ul>\n<li>Terminals stay in composition mode by default: Terminal, iTerm2, Ghostty, Warp, kitty, Alacritty, WezTerm and Hyper. You can add more apps under Settings → Composition Mode.</li>\n<li>Apps that don't report a caret position, such as Photoshop, switch to composition mode on their own.</li>\n<li>Existing settings are migrated the first time KeyMagic runs.</li>\n</ul>\n</li>\n<li>Direct-mode replacements now work in web editors and browsers:\n<ul>\n<li>Notion: typing vowel combinations such as \"တွေ့\" no longer produces \"တေွေ\", lines no longer merge, and backspace no longer deletes an extra character.</li>\n<li>Safari: backspacing words such as \"အဆင်ပြေ\" works.</li>\n<li>Chrome and Electron apps: ZWNJ-based keyboards can reorder vowels.</li>\n</ul>\n</li>\n<li>The input menu's \"Preferences...\" item is now \"Open KeyMagic...\".</li>\n</ul>\n<p><strong>Windows</strong></p>\n<ul>\n<li><strong>Direct mode</strong>\n<ul>\n<li>Edits now go through TSF in apps that support it. In Windows 11 Notepad, typing \"ပြော\" with ZawCode no longer leaves the line blank or produces wrong text.</li>\n<li>Space, Enter, Tab, Esc and shortcuts such as Ctrl+A no longer cause the next key to delete text. With ZawCode, a space typed before a word is no longer deleted.</li>\n<li>Microsoft Teams now uses direct mode by default. Existing settings are kept.</li>\n</ul>\n</li>\n<li><strong>Composition mode</strong>\n<ul>\n<li>Space, Enter and Tab now commit the text being composed. In apps that don't draw composition text, such as Subtitle Edit, typed text now appears right away instead of after the window is minimized and restored. (<a href=\"https://github.com/thantthet/keymagic-3/issues/18\">#18</a>)</li>\n</ul>\n</li>\n<li><strong>ARM64</strong>\n<ul>\n<li>The ARM64 input method DLL is now a single native ARM64X DLL. It runs natively in both ARM64 and x64 (emulated) apps.</li>\n</ul>\n</li>\n<li><strong>Windows Search and other sandboxed apps</strong>\n<ul>\n<li>Keyboards now load reliably in Windows Search and other low-integrity processes.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Linux</strong></p>\n<ul>\n<li>KeyMagic now works while Num Lock is on. Before, it typed plain Latin letters whenever Num Lock was on. (<a href=\"https://github.com/thantthet/keymagic-3/issues/25\">#25</a>)</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.12-1.aarch64.rpm",
+          "size": 5839222,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/keymagic3-0.0.12-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.12-1.x86_64.rpm",
+          "size": 4924834,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/keymagic3-0.0.12-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.12.dmg",
+          "size": 10209799,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/KeyMagic3-0.0.12.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.12.exe",
+          "size": 7946360,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/KeyMagic3-Setup-0.0.12.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.12_amd64.deb",
+          "size": 4689598,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/keymagic3_0.0.12_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.12_arm64.deb",
+          "size": 5069042,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.12/keymagic3_0.0.12_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.11",
+      "version": "0.0.11",
+      "title": null,
+      "date": "2026-04-27T20:00:04Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.11",
+      "notes_html": "<p><strong>All Platforms</strong></p>\n<ul>\n<li>Added an enable/disable toggle for installed keyboards. Disabled keyboards stay in the list but are hidden from hotkeys, the IME switcher, auto-activation, and tray/property menus.</li>\n<li>Keyboard cards now show secondary actions (View Layout, Disable, Remove) as compact 38×38 icon buttons with tooltips; Remove has a red danger hover.</li>\n<li>Keyboard layout viewer redesigned:\n<ul>\n<li>Pin and PDF buttons moved into the title bar as SVG icons under a unified ghost-button style.</li>\n<li>New per-key label layout: ASCII top-left, shifted top-right, unshifted bottom-center.</li>\n<li>Platform-aware modifier labels: CMD/OPT on macOS, SUPER on Linux, WIN/ALT on Windows.</li>\n<li>New visual style — white window, light-gray chassis, softly-shadowed keys.</li>\n</ul>\n</li>\n<li>External links (Website, GitHub) from the About page now open in the system browser. Previously broken on macOS where WKWebView silently ignored target=\"_blank\" clicks.</li>\n</ul>\n<p><strong>Linux</strong></p>\n<ul>\n<li>IBus layout/property menu now refreshes immediately when keyboards are enabled/disabled or installed/removed via the GUI — no need to deactivate and reactivate KeyMagic.</li>\n<li>Instructional code blocks (e.g. the IBus symbol customization commands) gained a one-click copy button.</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.11-1.aarch64.rpm",
+          "size": 5547860,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/keymagic3-0.0.11-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.11-1.x86_64.rpm",
+          "size": 4994300,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/keymagic3-0.0.11-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.11.dmg",
+          "size": 10576117,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/KeyMagic3-0.0.11.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.11.exe",
+          "size": 7811608,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/KeyMagic3-Setup-0.0.11.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.11_amd64.deb",
+          "size": 4701176,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/keymagic3_0.0.11_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.11_arm64.deb",
+          "size": 5136976,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.11/keymagic3_0.0.11_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.10",
+      "version": "0.0.10",
+      "title": null,
+      "date": "2025-09-07T07:46:11Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.10",
+      "notes_html": "<p><strong>All Platforms</strong></p>\n<ul>\n<li>Auto-activation feature - Ensures a keyboard is always active when keyboards are available</li>\n</ul>\n<p><strong>Windows</strong></p>\n<ul>\n<li>Windows code signing -  Installer and all application binaries are now code signed for security. Thanks to <a href=\"https://signpath.org/\" rel=\"nofollow\">SignPath</a>.</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.10-1.aarch64.rpm",
+          "size": 5700089,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/keymagic3-0.0.10-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.10-1.x86_64.rpm",
+          "size": 5492514,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/keymagic3-0.0.10-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.10.dmg",
+          "size": 10875917,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/KeyMagic3-0.0.10.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.10.exe",
+          "size": 7618984,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/KeyMagic3-Setup-0.0.10.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.10_amd64.deb",
+          "size": 5067000,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/keymagic3_0.0.10_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.10_arm64.deb",
+          "size": 5282924,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.10/keymagic3_0.0.10_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.9",
+      "version": "0.0.9",
+      "title": null,
+      "date": "2025-08-12T16:32:40Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.9",
+      "notes_html": "<h4>All Platforms</h4>\n<ul>\n<li>Redesigned Settings - Cleaner, organized interface with tabs</li>\n<li>Platform-specific features - Only see settings relevant to your operating system</li>\n</ul>\n<h4>Windows</h4>\n<ul>\n<li>Fixed application crashes - Resolved critical permission issues that caused KeyMagic to crash when accessing keyboard files</li>\n<li>Fixed compatibility - KeyMagic now works properly in sandboxed browsers and Windows Store apps</li>\n<li>Windows 10 stability - Fixed issues with the system tray icon</li>\n</ul>\n<h4>macOS</h4>\n<ul>\n<li>Input method bundle management - New settings for uninstalling/installing input method bundle</li>\n</ul>\n<h4>Linux</h4>\n<ul>\n<li>Better desktop integration - KeyMagic icon now appears correctly in the dock (Fedora/GNOME)</li>\n<li>Improved installation - Fixed setup issues on Debian and RPM-based systems</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.9-1.aarch64.rpm",
+          "size": 5698801,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/keymagic3-0.0.9-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.9-1.x86_64.rpm",
+          "size": 5495133,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/keymagic3-0.0.9-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.9.dmg",
+          "size": 10886034,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/KeyMagic3-0.0.9.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.9.exe",
+          "size": 6469867,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/KeyMagic3-Setup-0.0.9.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.9_amd64.deb",
+          "size": 5063020,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/keymagic3_0.0.9_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.9_arm64.deb",
+          "size": 5252352,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.9/keymagic3_0.0.9_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.8",
+      "version": "0.0.8",
+      "title": null,
+      "date": "2025-08-07T19:37:18Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.8",
+      "notes_html": "<h4>Cross-Platform Updates</h4>\n<ul>\n<li><strong>Visual App Picker</strong>: New visual application selector with icons makes it easy to choose which apps use composition mode - no more typing app names manually!\n<ul>\n<li>See your running applications with their icons</li>\n<li>Search to quickly find the app you want</li>\n<li>Simply click to add apps to your configuration</li>\n</ul>\n</li>\n<li><strong>Stability Improvements</strong>: Various bug fixes for smoother operation across all platforms</li>\n</ul>\n<h4>Windows Enhancements</h4>\n<ul>\n<li><strong>Microsoft Excel Compatibility</strong>: Added Excel to the default composition mode list, providing better typing experience</li>\n<li><strong>Text Selection Handling</strong>: Improved handling when typing with selected text, ensuring consistent behavior</li>\n</ul>\n<h4>macOS Improvements</h4>\n<ul>\n<li><strong>App Compatibility</strong>: Removed Chrome from the default composition mode list for improved typing experience</li>\n<li><strong>Enhanced Installation</strong>: Updated installer package with refreshed design and better visual layout</li>\n<li><strong>Universal Support</strong>: Improved compatibility with both Intel and Apple Silicon Macs</li>\n</ul>\n<h4>Linux</h4>\n<ul>\n<li>Remove <strong>fonts-myanmar</strong> recommendation from debian package</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.8-1.aarch64.rpm",
+          "size": 5693930,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/keymagic3-0.0.8-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.8-1.x86_64.rpm",
+          "size": 5491992,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/keymagic3-0.0.8-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.8.dmg",
+          "size": 10885470,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/KeyMagic3-0.0.8.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.8.exe",
+          "size": 6466355,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/KeyMagic3-Setup-0.0.8.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.8_amd64.deb",
+          "size": 5068734,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/keymagic3_0.0.8_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.8_arm64.deb",
+          "size": 5281550,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.8/keymagic3_0.0.8_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.7",
+      "version": "0.0.7",
+      "title": null,
+      "date": "2025-08-01T18:55:16Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.7",
+      "notes_html": "<h4>Announcing KeyMagic for All Major Desktops!</h4>\n<p>We are thrilled to announce a major milestone for KeyMagic! With this release, KeyMagic 3 is now available for <strong>macOS</strong> and <strong>Linux</strong> for the first time, bringing a powerful and consistent typing experience to all three major desktop platforms.</p>\n<p>This release also includes significant updates and new features for our <strong>Windows</strong> users.</p>\n<h5>✨ Highlights of this Release</h5>\n<ul>\n<li><strong>A Unified Experience:</strong> The KeyMagic settings window that is now consistent across Windows, macOS, and Linux.</li>\n<li><strong>Easy Keyboard Conversion:</strong> A new tool has been built into the app to help you convert your <code>.kms</code> keyboard files to the new <code>.km2</code> format with just a few clicks.</li>\n</ul>\n<h5>🎉 Introducing KeyMagic for macOS</h5>\n<p>Welcome, Mac users! KeyMagic now integrates seamlessly with macOS, offering the features you need for a great typing experience.</p>\n<ul>\n<li><strong>Full Hotkey Support:</strong> Set your favorite keyboard shortcuts to instantly switch between different keyboard layouts.</li>\n<li><strong>Menu Bar Integration:</strong> Easily select your desired keyboard right from the standard macOS input menu in the menu bar.</li>\n<li><strong>Switch Notifications:</strong> Get a clear, on-screen confirmation whenever you switch keyboards.</li>\n<li><strong>Smooth and Reliable Typing:</strong> KeyMagic is designed to work smoothly across all your Mac applications.</li>\n</ul>\n<h5>🎉 Introducing KeyMagic for Linux</h5>\n<p>KeyMagic is now available on Linux through the IBus input framework, bringing powerful keyboard customization to your desktop.</p>\n<ul>\n<li><strong>Flexible Keyboard Switching:</strong> Switch between keyboards instantly using customizable hotkeys or by selecting them directly from the IBus menu.</li>\n<li><strong>Easy Access to Settings:</strong> Launch the KeyMagic settings window directly from the IBus keyboard menu.</li>\n<li><strong>Broad Application Compatibility:</strong> We've worked to ensure that typing with KeyMagic is smooth and reliable across a wide variety of Linux applications.</li>\n</ul>\n<h5>🚀 New for Windows Users</h5>\n<p>We haven't forgotten our Windows users! This version is packed with new features and improvements.</p>\n<ul>\n<li><strong>Unified Installer:</strong> A single, convenient installer now supports all modern Windows systems (64-bit and ARM64), simplifying the setup process.</li>\n<li><strong>Smarter Tray Icon:</strong> The KeyMagic icon now only appears in the system tray when a KeyMagic keyboard is actively in use, saving space and reducing clutter.</li>\n<li><strong>Keyboard Layout Preview:</strong> Hover your mouse over the KeyMagic icon in the system tray to see a preview of the current keyboard layout.</li>\n<li><strong>Quick Access to Settings:</strong> Right-click the KeyMagic icon in your system tray to directly open the main settings window.</li>\n<li><strong>More Reliable Hotkeys:</strong> Keyboard switching hotkeys are now available only when KeyMagic is currently selected as active input method.</li>\n</ul>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-0.0.7-1.aarch64.rpm",
+          "size": 5650926,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/keymagic3-0.0.7-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-0.0.7-1.x86_64.rpm",
+          "size": 5444848,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/keymagic3-0.0.7-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-0.0.7.dmg",
+          "size": 6060111,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/KeyMagic3-0.0.7.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-0.0.7.exe",
+          "size": 6348939,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/KeyMagic3-Setup-0.0.7.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_0.0.7_amd64.deb",
+          "size": 5001456,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/keymagic3_0.0.7_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_0.0.7_arm64.deb",
+          "size": 5214904,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.7/keymagic3_0.0.7_arm64.deb"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.6",
+      "version": "0.0.6",
+      "title": null,
+      "date": "2025-07-21T06:11:00Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.6",
+      "notes_html": "<p>🎉 <strong>What's New</strong></p>\n<p><strong>✨ Visual Keyboard Layout</strong> • You can now see your keyboard layout visually! Just click on any keyboard in your list to preview how keys are mapped. Pin your favorite layouts to keep them visible while typing.</p>\n<p><strong>📌 Smarter Organization</strong> • Your keyboard list is now alphabetically sorted, making it easier to find what you need. Recently added keyboards get a \"just added\" badge so you can spot them quickly.</p>\n<p><strong>🔧 Better File Support</strong> • Double-click any .km2 keyboard file to open it directly in KeyMagic - no need to manually import anymore!</p>\n<p><strong>🔑 Better Hotkey System</strong> • KeyMagic now uses Windows' official hotkey system for more keyboard switching to prevents false antivirus warnings that sometimes occurred with the old system.</p>\n<p><strong>🪟 Clearer Instructions</strong> • We've made the \"How to activate KeyMagic\" section more prominent with the Windows logo, so you won't miss the important keyboard shortcut (Win + Space).</p>\n<p><strong>🎯 New Keyboard Icon</strong> • KeyMagic keyboards now have their own dedicated icon in the Windows language bar, separate from the app icon, making it easier to spot when you're using a KeyMagic keyboard.</p>\n<p><strong>🛡️ More Reliable</strong> • Behind the scenes, we've improved compatibility with different Windows versions and architectures, making KeyMagic more stable and reliable across all systems.</p>\n<p><strong>📦 Better Installation</strong> • The installer now handles updates more smoothly, properly managing different versions without conflicts.</p>\n<p><strong>🎨 Visual Polish</strong> • Updated icons and improved layout alignment make the app look cleaner and more professional.</p>\n<p><strong>Thank you for using KeyMagic! Your feedback helps us make it better with every release.</strong></p>",
+      "files": {
+        "windows_arm64": {
+          "name": "KeyMagic3-Setup-0.0.6-arm64.exe",
+          "size": 5353930,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.6/KeyMagic3-Setup-0.0.6-arm64.exe"
+        },
+        "windows_x64": {
+          "name": "KeyMagic3-Setup-0.0.6-x64.exe",
+          "size": 5277868,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.6/KeyMagic3-Setup-0.0.6-x64.exe"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.5",
+      "version": "0.0.5",
+      "title": null,
+      "date": "2025-07-17T13:26:42Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.5",
+      "notes_html": "<p>🎉 <strong>What's New</strong></p>\n<p><strong>Major Change: KeyMagic is Now a Windows Keyboard</strong></p>\n<p>KeyMagic has been completely redesigned to work as a native Windows keyboard service. This brings significant improvements to how you use KeyMagic:</p>\n<p><strong>Before:</strong> You had to turn KeyMagic on/off using a toggle button<br>\n<strong>Now:</strong> You select KeyMagic from the Windows language bar, just like any other keyboard</p>\n<p><strong>How to Use KeyMagic Now</strong></p>\n<ol>\n<li>\n<p><strong>Select KeyMagic from Windows Input List</strong></p>\n<ul>\n<li>Press <code>Win + Space</code> to open the Windows language switcher</li>\n<li>Select \"KeyMagic\" from the list of available keyboards</li>\n<li>When KeyMagic is selected, it's automatically active</li>\n</ul>\n</li>\n<li>\n<p><strong>Choose Your Keyboard Layout in KeyMagic Configurator</strong></p>\n<ul>\n<li>Open KeyMagic Configurator</li>\n<li>Select which keyboard layout you want to use (e.g., ပြည်ထောင်စု၊ မြန်စံ)</li>\n<li>Your selected layout will be active whenever KeyMagic is chosen in Windows</li>\n</ul>\n</li>\n</ol>\n<p><strong>New Features</strong></p>\n<p>🌍 <strong>Support for 200+ Languages</strong></p>\n<ul>\n<li>KeyMagic can now appear under any Windows language, not just English</li>\n<li>Use the new search feature to quickly find languages</li>\n<li>Type language names (e.g., \"Myanmar\", \"Chinese\") or codes (e.g., \"my-MM\", \"zh-CN\")</li>\n</ul>\n<p>🪟 <strong>Improved Windows Integration</strong></p>\n<ul>\n<li>Works seamlessly with all Windows applications</li>\n<li>Appears in the Windows Settings keyboard list</li>\n<li>Can be assigned keyboard shortcuts through Windows Settings</li>\n</ul>\n<p>🔤 <strong>Composition Mode for Better App Compatibility</strong></p>\n<ul>\n<li>Ensures KeyMagic works correctly with all applications, including Microsoft Teams, which doesn't support direct text editing</li>\n<li>When enabled, you'll see underlined text while typing before it's converted</li>\n<li>Can be configured per application - turn it on only for apps that need it</li>\n<li>Microsoft Teams is pre-configured to use composition mode automatically</li>\n<li>Most apps work fine without composition mode, but it's available when needed for compatibility</li>\n</ul>\n<p><strong>Important Changes</strong></p>\n<ol>\n<li>\n<p><strong>No More Toggle Button</strong>: KeyMagic no longer has an on/off switch. It's active when selected in Windows, inactive when not selected.</p>\n</li>\n<li>\n<p><strong>Language Bar Integration</strong>: You must select KeyMagic from the Windows language bar (Win + Space) to use it.</p>\n</li>\n<li>\n<p><strong>Per-Language Availability</strong>: You can configure which Windows languages show KeyMagic as an option.</p>\n</li>\n</ol>\n<p><strong>How to Get Started</strong></p>\n<ol>\n<li>After installation, KeyMagic will appear in your Windows language bar</li>\n<li>Press <code>Win + Space</code> and select KeyMagic</li>\n<li>Open KeyMagic Configurator to choose your preferred keyboard layout</li>\n<li>Start typing with your selected layout</li>\n</ol>\n<p><strong>Tips</strong></p>\n<ul>\n<li>Use the \"Open Windows keyboard settings\" button in KeyMagic Configurator to quickly assign a keyboard shortcut for switching to KeyMagic</li>\n<li>KeyMagic remembers your last used keyboard layout</li>\n<li>You can still use all your existing .km2 keyboard files</li>\n<li>You can customize composition mode behavior for specific applications</li>\n</ul>\n<p><strong>For Existing Users</strong></p>\n<p>If you're upgrading from an older version:</p>\n<ul>\n<li>Your keyboard layouts are preserved</li>\n<li>The main difference is how you activate KeyMagic (through Windows instead of a toggle)</li>\n<li>All your keyboard shortcuts within layouts still work the same way</li>\n</ul>\n<p><strong>📋 System Requirements</strong></p>\n<p>Windows 10/11 (x64 or ARM64)<br>\nMicrosoft Edge WebView2 Runtime (automatically installed if needed)</p>\n<hr>\n<p>Thank you for using KeyMagic! If you have any issues, please let us know.</p>",
+      "files": {
+        "windows_arm64": {
+          "name": "KeyMagic3-Setup-0.0.5-arm64.exe",
+          "size": 4838243,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.5/KeyMagic3-Setup-0.0.5-arm64.exe"
+        },
+        "windows_x64": {
+          "name": "KeyMagic3-Setup-0.0.5-x64.exe",
+          "size": 4893837,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.5/KeyMagic3-Setup-0.0.5-x64.exe"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.4",
+      "version": "0.0.4",
+      "title": null,
+      "date": "2025-07-14T17:01:25Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.4",
+      "notes_html": "<p>🎉 <strong>What's New</strong></p>\n<p><strong>⌨️ Better Keyboard Switching</strong></p>\n<ul>\n<li>Keyboard hotkeys now work as a toggle - press once to activate KeyMagic, press again to switch back to your system keyboard</li>\n<li>You can now use modifier-only hotkeys like Ctrl+Shift or Alt+Shift</li>\n</ul>\n<p><strong>📦 Improved Updates</strong></p>\n<ul>\n<li>Updates now appear in a dedicated window with properly formatted release notes</li>\n<li>You can now see which version you're running when the app starts</li>\n</ul>\n<p><strong>💪 More Stable</strong></p>\n<ul>\n<li>KeyMagic now prevents multiple copies from running at the same time</li>\n<li>Fixed several bugs that could cause unexpected behavior</li>\n</ul>\n<p><strong>🐛 Fixes</strong></p>\n<ul>\n<li>Fixed keyboard import wizard not registering hotkeys</li>\n<li>Various small improvements for better performance</li>\n</ul>\n<p><strong>📋 System Requirements</strong></p>\n<ul>\n<li>Windows 10/11 (x64 or ARM64)</li>\n<li>Microsoft Edge WebView2 Runtime (automatically installed if needed)</li>\n</ul>\n<hr>\n<p>Thank you for using KeyMagic! If you have any issues, please let us know.</p>",
+      "files": {
+        "windows_arm64": {
+          "name": "KeyMagic3-Setup-0.0.4-arm64.exe",
+          "size": 4721828,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.4/KeyMagic3-Setup-0.0.4-arm64.exe"
+        },
+        "windows_x64": {
+          "name": "KeyMagic3-Setup-0.0.4-x64.exe",
+          "size": 4769072,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.4/KeyMagic3-Setup-0.0.4-x64.exe"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.3",
+      "version": "0.0.3",
+      "title": null,
+      "date": "2025-07-13T08:05:34Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.3",
+      "notes_html": "<p>🎉 <strong>What's New</strong></p>\n<p><strong>Improved Installation Experience</strong></p>\n<ul>\n<li><strong>Automatic WebView2 Runtime Detection and Installation</strong>: KeyMagic now automatically detects if Microsoft Edge WebView2 Runtime is installed on your system. If not found, the installer will download and install it for you (~2MB download). This ensures the configuration interface works properly on all systems.</li>\n</ul>\n<p><strong>Better Update Experience</strong></p>\n<ul>\n<li><strong>Smoother Updates</strong>: Fixed the issue where updating KeyMagic would fail due to locked system files. The installer now uses version-suffixed DLL names and automatically cleans up old versions during upgrades, ensuring a seamless update process.</li>\n</ul>\n<p><strong>Visual Improvements</strong></p>\n<ul>\n<li><strong>New High-Resolution Icons</strong>: Updated all application icons with crisp, high-resolution versions for better display on modern screens</li>\n<li><strong>About Page Logo</strong>: Added the official KeyMagic logo to the About page for better brand identity</li>\n</ul>\n<p>🔧 <strong>Technical Improvements</strong></p>\n<ul>\n<li>Enhanced installer architecture with shared common procedures</li>\n<li>Improved deployment workflows for better release management</li>\n</ul>\n<p>📋 <strong>System Requirements</strong></p>\n<ul>\n<li>Windows 10/11 (x64 or ARM64)</li>\n<li>Microsoft Edge WebView2 Runtime (automatically installed if needed)</li>\n</ul>",
+      "files": {
+        "windows_arm64": {
+          "name": "KeyMagic3-Setup-0.0.3-arm64.exe",
+          "size": 4726960,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.3/KeyMagic3-Setup-0.0.3-arm64.exe"
+        },
+        "windows_x64": {
+          "name": "KeyMagic3-Setup-0.0.3-x64.exe",
+          "size": 4779004,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.3/KeyMagic3-Setup-0.0.3-x64.exe"
+        }
+      }
+    },
+    {
+      "tag": "v0.0.2",
+      "version": "0.0.2",
+      "title": null,
+      "date": "2025-07-12T17:39:36Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v0.0.2",
+      "notes_html": "<h3>New Features</h3>\n<ul>\n<li>Added keyboard import wizard for first-run experience</li>\n<li>Added color assignment for keyboards without icons</li>\n<li>Added icon support to kms2km2 converter</li>\n<li>Added validation and cleanup for missing keyboard files</li>\n<li>Added app data directory management for keyboard files</li>\n<li>Added support for KM2 file versions 1.3, 1.4, and 1.5</li>\n</ul>\n<h3>Improvements</h3>\n<ul>\n<li>Overwrite keyboards directory during installation for clean updates</li>\n<li>Consolidated Windows registry operations into centralized module</li>\n<li>Improved active keyboard icon visibility with outline and badge</li>\n<li>Simplified build scripts and added clean-all utility</li>\n</ul>\n<h3>Fixes</h3>\n<ul>\n<li>Replace existing keyboards when importing updates instead of duplicating</li>\n<li>Skip import wizard when no keyboards need importing</li>\n</ul>",
+      "files": {
+        "windows_arm64": {
+          "name": "KeyMagic3-Setup-0.0.2-arm64.exe",
+          "size": 4653695,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.2/KeyMagic3-Setup-0.0.2-arm64.exe"
+        },
+        "windows_x64": {
+          "name": "KeyMagic3-Setup-0.0.2-x64.exe",
+          "size": 4709906,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v0.0.2/KeyMagic3-Setup-0.0.2-x64.exe"
+        }
+      }
+    }
+  ]
+}

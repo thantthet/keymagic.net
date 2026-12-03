@@ -1,29 +1,135 @@
 {%- assign lang = page.lang | default: "en" -%}
 {%- assign t = site.data.downloads_text[lang] | default: site.data.downloads_text.en -%}
+{%- assign release = site.data.releases.releases | first -%}
+{%- assign releases_url = site.data.releases.repository | default: "https://github.com/thantthet/keymagic-3" | append: "/releases" -%}
+{%- capture notes_url %}{{ t.prefix }}/release-notes/{% endcapture -%}
+
 <div class="section-title">
   <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">KeyMagic 3</h2>
 </div>
 
-<div class="download-grid" style="margin-bottom: 4rem;">
-  {% for platform in site.data.downloads.keymagic_3.platforms %}
-  <div class="download-card animate delay-{{ forloop.index }}" style="border-color: var(--accent-color); background: rgba(14, 165, 233, 0.02);">
-    <div class="platform-icon" style="color: var(--accent-color);"><i class="{{ platform.icon }}"></i></div>
-    <div class="platform-name">{{ t.platform_name | replace: "%platform%", platform.name }}</div>
-    <div class="platform-version">{{ site.data.downloads.keymagic_3.version }}</div>
-    <a href="{{ site.data.downloads.keymagic_3.url }}" class="btn btn-primary">{{ t.download }}</a>
+{%- if release %}
+<section class="whats-new" aria-labelledby="whats-new-title">
+  <div class="whats-new-head">
+    <h3 id="whats-new-title">{{ t.whats_new | replace: "%version%", release.version }}</h3>
+    {%- assign released_on = release.date | date: "%-d %b %Y" %}
+    <span class="whats-new-date">{{ t.released | replace: "%date%", released_on }}</span>
   </div>
-  {% endfor %}
+  {%- if release.title %}<p class="whats-new-title" lang="en">{{ release.title }}</p>{% endif %}
+  <div class="whats-new-notes" id="whats-new-notes">
+    {% include release_notes.html release=release %}
+  </div>
+  <div class="whats-new-foot">
+    <button type="button" class="whats-new-toggle" id="whats-new-toggle" aria-controls="whats-new-notes" aria-expanded="true" hidden
+      data-more="{{ t.show_all }}" data-less="{{ t.show_less }}">{{ t.show_less }}</button>
+    <a href="{{ notes_url }}" class="inline-link">{{ t.all_notes }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</section>
+{%- endif %}
+
+{%- if release %}{%- assign files = release.files -%}{%- else -%}{%- assign files = nil -%}{%- endif %}
+<div class="download-grid release-grid">
+  <div class="download-card" data-os="windows">
+    <span class="for-you">{{ t.for_you }}</span>
+    <div class="platform-icon" style="color: var(--accent-color);"><i class="fab fa-windows"></i></div>
+    <div class="platform-name">{{ t.platform_name | replace: "%platform%", "Windows" }}</div>
+    <p class="platform-req">{{ t.windows_req }}</p>
+    {%- if files.windows %}
+    <a href="{{ files.windows.url }}" class="btn btn-primary">{{ t.download }}</a>
+    {%- assign mb = files.windows.size | divided_by: 104857.6 | round | divided_by: 10.0 %}
+    <span class="platform-file mono">{{ files.windows.name }} · {{ mb }} MB</span>
+    {%- else %}
+    <a href="{{ releases_url }}/latest" class="btn btn-primary">{{ t.download }}</a>
+    {%- endif %}
+  </div>
+
+  <div class="download-card" data-os="macos">
+    <span class="for-you">{{ t.for_you }}</span>
+    <div class="platform-icon" style="color: var(--accent-color);"><i class="fab fa-apple"></i></div>
+    <div class="platform-name">{{ t.platform_name | replace: "%platform%", "macOS" }}</div>
+    <p class="platform-req">{{ t.macos_req }}</p>
+    {%- if files.macos %}
+    <a href="{{ files.macos.url }}" class="btn btn-primary">{{ t.download }}</a>
+    {%- assign mb = files.macos.size | divided_by: 104857.6 | round | divided_by: 10.0 %}
+    <span class="platform-file mono">{{ files.macos.name }} · {{ mb }} MB</span>
+    {%- else %}
+    <a href="{{ releases_url }}/latest" class="btn btn-primary">{{ t.download }}</a>
+    {%- endif %}
+  </div>
+
+  <div class="download-card" data-os="linux">
+    <span class="for-you">{{ t.for_you }}</span>
+    <div class="platform-icon" style="color: var(--accent-color);"><i class="fab fa-linux"></i></div>
+    <div class="platform-name">{{ t.platform_name | replace: "%platform%", "Linux" }}</div>
+    <p class="platform-req">{{ t.linux_req }}</p>
+    <p class="linux-cmd-label">{{ t.linux_cmd }}</p>
+    <div class="linux-cmd">
+      <code id="linux-cmd">curl -fsSL https://thantthet.github.io/keymagic-3/install.sh | bash</code>
+      <button type="button" class="copy-btn" data-copy="linux-cmd" data-copied="{{ t.copied }}" aria-label="{{ t.copy }}"><i class="far fa-copy" aria-hidden="true"></i> <span>{{ t.copy }}</span></button>
+    </div>
+    {%- if files.deb_amd64 or files.rpm_x86_64 %}
+    <details class="linux-packages">
+      <summary>{{ t.packages }}</summary>
+      <dl>
+        <dt>{{ t.deb }}</dt>
+        <dd>{% if files.deb_amd64 %}<a href="{{ files.deb_amd64.url }}">Intel/AMD</a>{% endif %}{% if files.deb_arm64 %} · <a href="{{ files.deb_arm64.url }}">ARM</a>{% endif %}</dd>
+        <dt>{{ t.rpm }}</dt>
+        <dd>{% if files.rpm_x86_64 %}<a href="{{ files.rpm_x86_64.url }}">Intel/AMD</a>{% endif %}{% if files.rpm_aarch64 %} · <a href="{{ files.rpm_aarch64.url }}">ARM</a>{% endif %}</dd>
+      </dl>
+    </details>
+    {%- endif %}
+  </div>
 </div>
 
-<p class="downloads-intro" style="margin: -2.5rem 0 4rem; color: var(--text-secondary);">
+<p class="downloads-intro" style="margin: -1rem 0 4rem; color: var(--text-secondary);">
   {%- capture install_url %}{{ t.prefix }}/docs/installation{% endcapture -%}
   {%- capture start_url %}{{ t.prefix }}/docs/getting-started{% endcapture -%}
   {{ t.new_to | replace: "%install%", install_url | replace: "%start%", start_url }}
   {%- capture verify_url %}{{ t.prefix }}/docs/verifying-downloads{% endcapture %}
   <span class="signed-note"><i class="fas fa-shield-alt" aria-hidden="true"></i> {{ t.signed_note | replace: "%verify%", verify_url }}</span>
+  <span class="signed-note"><i class="fab fa-github" aria-hidden="true"></i> {{ t.github_all | replace: "%releases%", releases_url }}</span>
 </p>
-<style>.downloads-intro .signed-note { display: block; margin-top: 0.75rem; }</style>
-<style>.downloads-intro .inline-link { color: var(--accent-color); text-decoration: none; font-weight: 600; }</style>
+
+<script>
+  (function () {
+    // Put the visitor's system first.
+    var ua = navigator.userAgent;
+    var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    var os = null;
+    if (/iPhone|iPad|Android/i.test(ua)) os = null;
+    else if (/Mac/i.test(p + ua)) os = "macos";
+    else if (/Win/i.test(p + ua)) os = "windows";
+    else if (/Linux|X11|CrOS/i.test(p + ua)) os = "linux";
+    var card = os && document.querySelector('.release-grid [data-os="' + os + '"]');
+    if (card) card.classList.add("is-yours");
+
+    // Long notes start folded.
+    var notes = document.getElementById("whats-new-notes");
+    var toggle = document.getElementById("whats-new-toggle");
+    if (notes && toggle && notes.scrollHeight > 360) {
+      var set = function (open) {
+        notes.classList.toggle("folded", !open);
+        toggle.setAttribute("aria-expanded", open);
+        toggle.textContent = open ? toggle.dataset.less : toggle.dataset.more;
+      };
+      toggle.hidden = false;
+      set(false);
+      toggle.addEventListener("click", function () { set(notes.classList.contains("folded")); });
+    }
+
+    document.querySelectorAll(".copy-btn").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var text = document.getElementById(button.dataset.copy).textContent;
+        var label = button.querySelector("span");
+        var original = label.textContent;
+        navigator.clipboard.writeText(text).then(function () {
+          label.textContent = button.dataset.copied;
+          setTimeout(function () { label.textContent = original; }, 1500);
+        });
+      });
+    });
+  })();
+</script>
 
 <div class="section-title">
   <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">{{ t.create_heading }}</h2>

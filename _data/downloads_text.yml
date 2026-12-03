@@ -8,6 +8,26 @@ en:
   create_title: Built into KeyMagic 3
   create_body: "You don't need a separate editor. Open KeyMagic, go to Create Keyboard, and open a keyboard script (.kms) or start from a template. KeyMagic compiles it each time you save, lets you try it as you type, and adds it to your keyboards in one click."
   create_button: Read the Guide
+  whats_new: "What's new in %version%"
+  released: "Released %date%"
+  show_all: Show all changes
+  show_less: Show fewer changes
+  all_notes: Release notes for every version
+  notes_in_english: ""
+  for_you: For this computer
+  windows_req: Windows 10 (1809) or later · x64 and ARM64
+  macos_req: macOS 10.15 or later · Apple silicon and Intel
+  linux_req: Ubuntu, Debian, Fedora, openSUSE · Intel/AMD and ARM
+  linux_cmd: "Install with one command. It also keeps KeyMagic up to date:"
+  copy: Copy
+  copied: Copied
+  packages: Or download a package
+  deb: Ubuntu / Debian (.deb)
+  rpm: Fedora / openSUSE (.rpm)
+  github_all: 'All files and older versions are on <a href="%releases%" class="inline-link">GitHub</a>.'
+  notes_title: Release Notes
+  notes_files: Files on GitHub
+  notes_latest: Latest
 my:
   prefix: /my
   platform_name: "%platform% အတွက် KeyMagic 3"
@@ -18,3 +38,23 @@ my:
   create_title: KeyMagic 3 တွင် တစ်ပါတည်း ပါဝင်ပြီးဖြစ်သည်
   create_body: "သီးခြား editor တစ်ခု မလိုအပ်ပါ။ KeyMagic ကို ဖွင့်ပြီး Create Keyboard သို့ သွားကာ ကီးဘုတ် script (.kms) ကို ဖွင့်ပါ သို့မဟုတ် နမူနာပုံစံတစ်ခုမှ စတင်ပါ။ သင် သိမ်းဆည်းသည့်အခါတိုင်း KeyMagic က compile လုပ်ပေးကာ စာရိုက်ရင်း တစ်ခါတည်း စမ်းသပ်နိုင်ပြီး ကလစ်တစ်ချက်နှိပ်ရုံဖြင့် သင့်ကီးဘုတ်များထဲသို့ ထည့်သွင်းပေးပါသည်။"
   create_button: လမ်းညွှန် ဖတ်ရှုရန်
+  whats_new: "%version% တွင် အသစ်ပါဝင်လာသည်များ"
+  released: "%date% တွင် ထုတ်ဝေသည်"
+  show_all: အပြောင်းအလဲအားလုံး ပြရန်
+  show_less: အနည်းငယ်သာ ပြရန်
+  all_notes: ဗားရှင်းတိုင်း၏ ထုတ်ဝေမှု မှတ်စုများ
+  notes_in_english: ဤထုတ်ဝေမှု မှတ်စုကို အင်္ဂလိပ်ဘာသာဖြင့်သာ ရေးသားထားပါသည်။
+  for_you: ဤကွန်ပျူတာအတွက်
+  windows_req: Windows 10 (1809) နှင့်အထက် · x64 နှင့် ARM64
+  macos_req: macOS 10.15 နှင့်အထက် · Apple silicon နှင့် Intel
+  linux_req: Ubuntu၊ Debian၊ Fedora၊ openSUSE · Intel/AMD နှင့် ARM
+  linux_cmd: "command တစ်ကြောင်းဖြင့် ထည့်သွင်းပါ။ နောက်ပိုင်းတွင် KeyMagic ကို အလိုအလျောက် update လုပ်ပေးပါသည်-"
+  copy: ကူးယူရန်
+  copied: ကူးယူပြီး
+  packages: သို့မဟုတ် package ဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပါ
+  deb: Ubuntu / Debian (.deb)
+  rpm: Fedora / openSUSE (.rpm)
+  github_all: 'ဖိုင်အားလုံးနှင့် ဗားရှင်းဟောင်းများကို <a href="%releases%" class="inline-link">GitHub</a> တွင် ရယူနိုင်ပါသည်။'
+  notes_title: ထုတ်ဝေမှု မှတ်စုများ
+  notes_files: GitHub ရှိ ဖိုင်များ
+  notes_latest: နောက်ဆုံးထွက်

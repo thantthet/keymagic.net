@@ -1,14 +1,3 @@
-keymagic_3:
-  version: v1.0.0
-  url: https://github.com/thantthet/keymagic-3/releases/tag/v1.0.0
-  platforms:
-    - name: Windows
-      icon: fab fa-windows
-    - name: macOS
-      icon: fab fa-apple
-    - name: Linux
-      icon: fab fa-linux
-
 mobile_apps:
   - name: TTKeyboard for iOS
     icon: fab fa-app-store-ios

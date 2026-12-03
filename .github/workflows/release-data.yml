@@ -1,0 +1,43 @@
+name: Update release data
+
+# Run this from the Actions tab after publishing a KeyMagic 3 release.
+# It refreshes _data/releases.json (versions, download links and release
+# notes) and redeploys the site if anything changed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: release-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch releases from GitHub
+        run: python3 tools/fetch_releases.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and redeploy if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- _data/releases.json; then
+            echo "Release data is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/releases.json
+          git commit -m "Update release data"
+          git push
+          # Pushes made with GITHUB_TOKEN don't start other workflows, so
+          # start the Pages deploy directly.
+          gh workflow run jekyll.yml --ref "${GITHUB_REF_NAME}"

@@ -1,0 +1,16 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.downloads_text[lang] | default: site.data.downloads_text.en -%}
+<div class="release-list">
+  {%- for release in site.data.releases.releases %}
+  <section class="release-entry" id="{{ release.tag }}">
+    <div class="release-entry-head">
+      <h2>{{ release.version }}</h2>
+      {%- if forloop.first %}<span class="release-badge">{{ t.notes_latest }}</span>{% endif %}
+      <span class="release-date">{{ release.date | date: "%-d %b %Y" }}</span>
+      <a href="{{ release.url }}" class="inline-link">{{ t.notes_files }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    {%- if release.title %}<p class="whats-new-title" lang="en">{{ release.title }}</p>{% endif %}
+    {% include release_notes.html release=release %}
+  </section>
+  {%- endfor %}
+</div>

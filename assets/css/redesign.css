@@ -448,3 +448,75 @@ html:lang(my) {
 }
 html:lang(my) .content-body { line-height: 2; }
 html:lang(my) h1, html:lang(my) h2, html:lang(my) h3 { line-height: 1.6; }
+
+/* Downloads: what's new, release cards, release notes */
+.downloads-intro .signed-note { display: block; margin-top: 0.75rem; }
+.inline-link { color: var(--accent-color); text-decoration: none; font-weight: 600; }
+.inline-link:hover { text-decoration: underline; }
+
+.whats-new {
+  background: var(--surface-color);
+  border: 1px solid var(--surface-border);
+  border-radius: 20px;
+  padding: 2rem 2.25rem 1.5rem;
+  margin: 0 0 2rem;
+}
+.whats-new-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.whats-new-head h3 { margin: 0; font-size: 1.35rem; }
+.whats-new-date, .release-date { font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary); }
+.whats-new-title { font-weight: 600; margin: 0.75rem 0 0; }
+.whats-new-notes { position: relative; margin-top: 0.75rem; }
+.whats-new-notes.folded { max-height: 300px; overflow: hidden; }
+.whats-new-notes.folded::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 90px;
+  background: linear-gradient(to bottom, transparent, var(--surface-color));
+}
+.whats-new-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--surface-border); }
+.whats-new-toggle {
+  font: inherit; font-weight: 600; color: var(--text-primary); cursor: pointer;
+  background: transparent; border: 1px solid var(--surface-border); border-radius: 999px; padding: 0.4rem 1.1rem;
+}
+.whats-new-toggle:hover { border-color: var(--accent-color); color: var(--accent-color); }
+
+.release-notes-body { color: var(--text-primary); line-height: 1.65; }
+.release-notes-body > :first-child { margin-top: 0; }
+.release-notes-body p { margin: 0.75rem 0 0.35rem; }
+.release-notes-body ul { margin: 0.25rem 0 0.5rem; padding-left: 1.4rem; }
+.release-notes-body li { margin: 0.2rem 0; }
+.release-notes-body h3, .release-notes-body h4, .release-notes-body h5 { font-size: 1.05rem; margin: 1.25rem 0 0.4rem; }
+.release-notes-body a { color: var(--accent-color); }
+.release-notes-body code { font-family: var(--font-mono); font-size: 0.9em; background: rgba(0, 0, 0, 0.05); padding: 0.1rem 0.35rem; border-radius: 4px; }
+.release-notes-body img { max-width: 100%; height: auto; }
+.release-notes-lang { font-size: 0.9rem; color: var(--text-secondary); margin: 0 0 0.5rem; }
+
+.release-grid { margin-top: 0; }
+.release-grid .download-card { min-height: 0; padding: 2.25rem 1.75rem 2rem; }
+.release-grid .download-card.is-yours { order: -1; border-color: var(--accent-color); box-shadow: 0 0 0 1px var(--accent-color); }
+.release-grid .platform-icon { margin-bottom: 1rem; }
+.for-you {
+  display: none; position: absolute; top: 1rem; right: 1rem;
+  font-size: 0.75rem; font-weight: 600; color: #fff; background: var(--accent-color);
+  padding: 0.2rem 0.65rem; border-radius: 999px;
+}
+.is-yours .for-you { display: inline-block; }
+.platform-req { color: var(--text-secondary); font-size: 0.9rem; margin: 0 0 1.5rem; }
+.platform-file { display: block; margin-top: 0.75rem; font-size: 0.75rem; color: var(--text-secondary); word-break: break-all; }
+.linux-cmd-label { font-size: 0.85rem; color: var(--text-secondary); margin: auto 0 0.5rem; text-align: left; width: 100%; }
+.linux-cmd { width: 100%; display: flex; align-items: stretch; border: 1px solid var(--surface-border); border-radius: 10px; overflow: hidden; text-align: left; }
+.linux-cmd code { flex: 1; font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5; padding: 0.6rem 0.75rem; background: rgba(0, 0, 0, 0.04); word-break: break-all; }
+.copy-btn { font: inherit; font-size: 0.8rem; font-weight: 600; border: 0; border-left: 1px solid var(--surface-border); background: var(--accent-color); color: #fff; padding: 0 0.85rem; cursor: pointer; white-space: nowrap; }
+.copy-btn:hover { filter: brightness(1.08); }
+.linux-packages { width: 100%; margin-top: 1rem; text-align: left; font-size: 0.9rem; }
+.linux-packages summary { cursor: pointer; color: var(--accent-color); font-weight: 600; }
+.linux-packages dl { margin: 0.6rem 0 0; display: grid; grid-template-columns: auto auto; gap: 0.35rem 0.75rem; }
+.linux-packages dt { color: var(--text-secondary); }
+.linux-packages dd { margin: 0; }
+.linux-packages a { color: var(--accent-color); }
+
+.release-list { list-style: none; padding: 0; margin: 2rem 0; }
+.release-entry { border-top: 1px solid var(--surface-border); padding: 2rem 0; }
+.release-entry-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.release-entry-head h2 { margin: 0; font-size: 1.5rem; }
+.release-badge { font-size: 0.75rem; font-weight: 600; color: #fff; background: var(--accent-color); padding: 0.15rem 0.6rem; border-radius: 999px; }
+.release-entry-head .inline-link { margin-left: auto; font-size: 0.9rem; }
+.release-entry .whats-new-title { margin-bottom: 0.25rem; }
