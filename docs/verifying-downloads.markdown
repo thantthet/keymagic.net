@@ -7,6 +7,14 @@ ref: docs/verifying-downloads
 
 KeyMagic reads everything you type, so only install a copy you know came from us. Every KeyMagic 3 release is digitally signed. A signature proves who built the file and that nobody has changed it since.
 
+## Why a copy that looks right isn't enough
+
+KeyMagic is open source: anyone can read its code and see what it does. Genuine KeyMagic doesn't record, save or send anything you type. Your typing stays on your computer.
+
+Being open source also means anyone can take that code, add something that secretly records what you type, such as passwords and messages, and build a copy that looks and works exactly like KeyMagic. You can't tell the two apart by using them.
+
+What such a copy can't have is our signature. That's why the checks below matter more than where the file seems to come from or what it's called.
+
 ## How releases are built
 
 KeyMagic's source code is public on GitHub. Each release is built and signed by GitHub Actions, GitHub's build service, from the source code tagged for that release, not on anyone's own computer. The build for every release is listed, with its full log, on the [release builds page](https://github.com/thantthet/keymagic-3/actions/workflows/release.yml).
