@@ -1,5 +1,5 @@
 <div class="section-title">
-  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">KeyMagic 3 (Beta)</h2>
+  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">KeyMagic 3</h2>
 </div>
 
 <div class="download-grid" style="margin-bottom: 4rem;">
@@ -8,37 +8,23 @@
     <div class="platform-icon" style="color: var(--accent-color);"><i class="{{ platform.icon }}"></i></div>
     <div class="platform-name">KeyMagic 3 for {{ platform.name }}</div>
     <div class="platform-version">{{ site.data.downloads.keymagic_3.version }}</div>
-    <a href="{{ site.data.downloads.keymagic_3.url }}" class="btn btn-primary">Download Beta</a>
+    <a href="{{ site.data.downloads.keymagic_3.url }}" class="btn btn-primary">Download</a>
   </div>
   {% endfor %}
 </div>
 
-<div class="section-title">
-  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">KeyMagic 2 (Legacy)</h2>
-</div>
-
-<div class="download-grid">
-  {% for item in site.data.downloads.desktop_clients %}
-  <div class="download-card animate delay-{{ forloop.index }}">
-    <div class="platform-icon"><i class="{{ item.icon }}"></i></div>
-    <div class="platform-name">{{ item.platform }}</div>
-    <div class="platform-version">{{ item.version }}</div>
-    <a href="{{ item.url }}" class="btn {% if item.platform == 'Windows' or item.platform == 'macOS' %}btn-primary{% else %}btn-secondary{% endif %}">
-      {% if item.platform == 'Windows' or item.platform == 'macOS' %}Download{% else %}Get Started{% endif %}
-    </a>
-  </div>
-  {% endfor %}
-</div>
+<p style="margin: -2.5rem 0 4rem; color: var(--text-secondary);">
+  New to KeyMagic? Follow the <a href="/docs/installation" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">installation guide</a> for your system, then <a href="/docs/getting-started" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">turn KeyMagic on</a>.
+</p>
 
 <div class="section-title">
-  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">For Developers</h2>
+  <h2 class="mono" style="font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color);">Create Your Own Keyboard</h2>
 </div>
 
-{% assign dev = site.data.downloads.developer_tools %}
 <div style="background: var(--surface-color); border: 1px solid var(--surface-border); border-radius: 20px; padding: 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
   <div style="flex: 1; min-width: 300px;">
-    <h3 class="mono">{{ dev.name }}</h3>
-    <p style="color: var(--text-secondary); margin-top: 1rem;">{{ dev.description }}</p>
+    <h3 class="mono">Built into KeyMagic 3</h3>
+    <p style="color: var(--text-secondary); margin-top: 1rem;">You don't need a separate editor. Open KeyMagic, go to Create Keyboard, and open a keyboard script (.kms) or start from a template. KeyMagic compiles it each time you save, lets you try it as you type, and adds it to your keyboards in one click.</p>
   </div>
-  <a href="{{ dev.url }}" class="btn btn-primary">Download kEditor</a>
+  <a href="/docs/kms-to-km2-conversion" class="btn btn-primary">Read the Guide</a>
 </div>
