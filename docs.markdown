@@ -1,49 +1,48 @@
 ---
 title: Documentation
 date: 2025-01-07 12:00:00 +06:30
+lang: en
+ref: docs
 ---
 
-# KeyMagic Documentation
+Guides for installing, setting up and using KeyMagic 3 on Windows, macOS and Linux.
 
-Welcome to the KeyMagic documentation. Here you'll find detailed guides on configuring and using KeyMagic's features across different platforms.
+## Start here
 
-## Platform-Specific Guides
+#### [Installation](/docs/installation)
+Install KeyMagic 3 on Windows, macOS, Ubuntu or another Linux distribution.
 
-### Windows
+#### [Getting Started](/docs/getting-started)
+Turn KeyMagic on as an input method, switch to it, and choose a keyboard.
 
-#### [Composition Mode Configuration Guide](/docs/composition-mode-windows)
-Learn how to configure composition mode for Windows applications that work better with IME-style text input. This guide covers when and how to enable composition mode for specific applications like Microsoft Teams and Excel.
+#### [Adding and Managing Keyboards](/docs/managing-keyboards)
+Add keyboards, set hotkeys, view and print layouts, and turn keyboards off or remove them.
 
-### macOS
+#### [Troubleshooting](/docs/troubleshooting)
+What to do when KeyMagic doesn't appear, doesn't type, or types wrong text.
 
-#### [Direct Mode Configuration Guide](/docs/direct-mode-macos)
-Understand how to configure direct mode for macOS applications. While most macOS apps work best with composition mode, some applications can benefit from direct text input. This guide explains the differences and how to configure apps for direct mode.
+## Using KeyMagic
 
-### Developer Tools
+#### [Direct and Composition Mode on macOS](/docs/direct-mode-macos)
+KeyMagic types directly into most macOS apps, and uses composition mode for terminals and apps that need it. How the two modes work and how to switch an app.
 
-#### [KMS to KM2 Conversion Guide](/docs/kms-to-km2-conversion)
-Learn how to convert KeyMagic Script (KMS) files to compiled KM2 keyboard files using the KeyMagic Configurator. This guide covers the conversion process, troubleshooting common errors, and tips for keyboard development.
+#### [Direct and Composition Mode on Windows](/docs/composition-mode-windows)
+How the two modes work on Windows and how to switch an app to composition mode.
 
-## Key Concepts
+#### [Keeping KeyMagic Up to Date](/docs/updates)
+How KeyMagic checks for updates, and how to install them.
 
-### Input Modes
+## Creating keyboards
 
-KeyMagic supports two text input modes across platforms:
+#### [Creating a Keyboard in KeyMagic 3](/docs/kms-to-km2-conversion)
+Build your own keyboard in the KeyMagic app: open a KeyMagic script (.kms) or start from a template, try it as you type, then add it to your keyboards or save it as a .km2 file to share.
 
-- **Direct Mode**: Text is inserted immediately into the application as you type
-- **Composition Mode**: Text appears with an underline while typing and is committed when complete
+## Coming from KeyMagic 2
 
-Both modes produce exactly the same final text output. The difference is purely in how the text is displayed during typing, which affects application compatibility.
+#### [Moving from KeyMagic 2](/docs/moving-from-keymagic-2)
+Your keyboards still work. What's different, and how to remove KeyMagic 2.
 
-### Platform Differences
+## Need help?
 
-- **Windows**: Direct mode is the default, with composition mode available for apps that need it
-- **macOS**: Composition mode is the default, as most macOS apps don't support direct mode properly
-
-## Need Help?
-
-If you have questions or encounter issues:
-
-1. Check the platform-specific guides above
-2. Visit our [FAQ](/faq) section
-3. [Report an issue](/report) on our GitHub repository
+1. Check the [FAQ](/faq).
+2. [Report an issue](/report) on GitHub.

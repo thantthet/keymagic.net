@@ -8,7 +8,7 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="{{ "/assets/css/redesign.css" | relative_url }}">
   
@@ -38,9 +38,9 @@
       </a>
       <ul class="nav-links">
         <li><a href="/downloads" class="{% if page.url contains '/downloads' %}nav-active{% endif %}">Downloads</a></li>
-        <li><a href="/installation" class="{% if page.url contains '/installation' %}nav-active{% endif %}">Installation</a></li>
         <li><a href="/keyboards" class="{% if page.url contains '/keyboards' %}nav-active{% endif %}">Keyboards</a></li>
-        <li><a href="/faq" class="{% if page.url == '/faq/' %}nav-active{% endif %}">FAQ</a></li>
+        <li><a href="{% if page.lang == 'my' %}/my/docs{% else %}/docs{% endif %}" class="{% if page.url contains '/docs' %}nav-active{% endif %}">Docs</a></li>
+        <li><a href="{% if page.lang == 'my' %}/my/faq{% else %}/faq{% endif %}" class="{% if page.url contains '/faq' %}nav-active{% endif %}">FAQ</a></li>
         <li><a href="https://github.com/thantthet/keymagic-3/issues" class="{% if page.url == '/report/' %}nav-active{% endif %}">Report</a></li>
       </ul>
       <a href="/downloads" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Get Started</a>
@@ -68,8 +68,9 @@
             <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">Resources</h4>
             <ul style="list-style: none; display: grid; gap: 0.5rem;">
               <li><a href="/downloads" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Downloads</a></li>
-              <li><a href="/installation" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Installation</a></li>
+              <li><a href="/docs/installation" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Installation</a></li>
               <li><a href="/keyboards" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Keyboards</a></li>
+              <li><a href="/docs" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Docs</a></li>
             </ul>
           </div>
           <div>

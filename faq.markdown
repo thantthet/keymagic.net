@@ -1,36 +1,70 @@
 ---
 title: FAQ
 date:  2019-09-23 17:27:59 +06:30
+lang: en
+ref: faq
 ---
 
-## Mac OS X <i class="fab fa-apple"></i>
+## General
 
-### I cannot turn off KeyMagic at login window (Note: **Issue solved in macOS Sierra**)
+### Is KeyMagic free?
 
-KeyMagic has no control of switching on/off input methods on macOS. This likely to be a bug of macOS itself.
+Yes. KeyMagic is free and open source, under the GPL-2.0 licence. The source is on [GitHub](https://github.com/thantthet/keymagic-3).
 
-**Prevention:** You can avoid this issue by selecting `System Preferences > Users & Group > Login Options > Show Input menu in login window`. (but not always work 🤷‍♂️)
+### Which systems does KeyMagic 3 run on?
 
-**Workaround:** You can do a hard shutdown/restart your mac when you are already stuck at login screen.
+Windows 10 (version 1809 or later) and Windows 11, macOS 10.15 or later, and Linux with IBus, such as Ubuntu and Fedora. See [Installation](/docs/installation).
 
-### How to install keyboard layouts?
+### How do I start typing with KeyMagic?
 
-On macOS, you can install keyboard layouts by copying `km2` file into `~/.keymagic` (Please create directory if not exists)
+Turn KeyMagic on as an input method once, then switch to it. See [Getting Started](/docs/getting-started).
 
-### KeyMagic keyboard menu is empty and KeyMagic won't work
+### How do I install a keyboard?
 
-This is known bug and still figuring out for a fix. In the meantime, you can kill KeyMagic process from Activity Monitor and try to type again.
+Open the KeyMagic app, click **Add** on the Keyboards page and choose a `.km2` file. See [Adding and Managing Keyboards](/docs/managing-keyboards).
 
-### I don't like notifications being shown up when I switch keyboards
+### Do my KeyMagic 2 keyboards work?
 
-Sure, you can disable
-1. Go to `System Preferences > Notifications > KeyMagic`.
-2. Set alert style to None.
+Yes. KeyMagic 3 uses the same `.km2` files. See [Moving from KeyMagic 2](/docs/moving-from-keymagic-2).
 
----
+### Can I make my own keyboard?
+
+Yes, in the KeyMagic app itself: go to **Create Keyboard**. See [Creating a Keyboard in KeyMagic 3](/docs/kms-to-km2-conversion).
+
+### Can I switch keyboards with a shortcut?
+
+Yes. Give each keyboard a hotkey on the Keyboards page. See [Hotkeys](/docs/managing-keyboards#hotkeys).
+
+### How do I update KeyMagic?
+
+KeyMagic checks once a day and tells you when there's a new version. See [Keeping KeyMagic Up to Date](/docs/updates).
+
+## macOS <i class="fab fa-apple"></i>
+
+### Why does text sometimes appear underlined?
+
+Terminals, and apps that don't report where the caret is, use composition mode: the text you're composing is underlined until it's finished. Other apps get text directly. See [Direct and Composition Mode on macOS](/docs/direct-mode-macos).
+
+### KeyMagic stopped working in an app
+
+Quit and reopen the app. If that doesn't help, see [Troubleshooting](/docs/troubleshooting).
 
 ## Windows <i class="fab fa-windows"></i>
 
-### I get runtime error when starting KeyMagic
+### KeyMagic isn't in the Win + Space list
 
-This could be because of missing dependencies. Please refer to notes written at downloads page.
+Add your language in the KeyMagic app under **Settings → Languages**. See [Troubleshooting](/docs/troubleshooting).
+
+### Why does text sometimes appear underlined?
+
+Apps in the composition mode list show the text you're composing underlined until it's finished. See [Direct and Composition Mode on Windows](/docs/composition-mode-windows).
+
+## Linux <i class="fab fa-linux"></i>
+
+### KeyMagic isn't in GNOME's input sources
+
+Restart IBus from the KeyMagic app's Settings, or log out and back in. See [Troubleshooting](/docs/troubleshooting).
+
+## Still have a question?
+
+[Report an issue](/report) on GitHub.

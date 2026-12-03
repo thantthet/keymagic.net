@@ -10,7 +10,7 @@ title: KeyMagic - Smart Complex Script IME
     <p>The smart keyboard input method editor designed for precision and ease. Type Myanmar and other complex languages across Windows, macOS, and Linux.</p>
     <div class="hero-btns">
       <a href="/downloads" class="btn btn-primary">Download Now</a>
-      <a href="/installation" class="btn btn-secondary">Installation Guide</a>
+      <a href="/docs/installation" class="btn btn-secondary">Installation Guide</a>
     </div>
   </div>
 

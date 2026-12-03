@@ -2,6 +2,16 @@
 layout: default
 ---
 <article class="container" style="padding-top: 120px; padding-bottom: 6rem;">
+  {%- if page.ref -%}
+  {%- assign versions = site.pages | where: "ref", page.ref | sort: "lang" -%}
+  {%- if versions.size > 1 -%}
+  <nav class="lang-toggle" aria-label="Language">
+    {%- for version in versions -%}
+    <a href="{{ version.url | relative_url }}" lang="{{ version.lang }}" hreflang="{{ version.lang }}"{% if version.lang == page.lang %} aria-current="page"{% endif %}>{% if version.lang == "my" %}မြန်မာ{% else %}English{% endif %}</a>
+    {%- endfor -%}
+  </nav>
+  {%- endif -%}
+  {%- endif -%}
   <div class="page-title-section" style="margin-bottom: 3rem;">
     <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">{{ page.title }}</h1>
     {% if page.description %}
@@ -23,5 +33,12 @@ layout: default
   .content-body a { color: var(--accent-color); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
   .content-body a:hover { border-color: var(--accent-color); }
   .content-body blockquote { border-left: 4px solid var(--accent-color); padding-left: 1.5rem; margin: 2rem 0; font-style: italic; background: rgba(0,0,0,0.03); padding: 1.5rem 2rem; border-radius: 0 8px 8px 0; }
+  .lang-toggle { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 1.5rem; border: 1px solid var(--surface-border); border-radius: 999px; background: var(--surface-color); }
+  .lang-toggle a { padding: 0.35rem 1rem; border-radius: 999px; color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; }
+  .lang-toggle a:hover { color: var(--text-primary); }
+  .lang-toggle a[aria-current="page"] { background: var(--accent-color); color: #fff; }
+  .content-body table { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; }
+  .content-body th, .content-body td { border-bottom: 1px solid var(--surface-border); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+  .content-body th { color: var(--text-primary); }
   .content-body code { font-family: var(--font-mono); background: rgba(0,0,0,0.05); padding: 0.2rem 0.4rem; border-radius: 4px; font-size: 0.9em; }
 </style>

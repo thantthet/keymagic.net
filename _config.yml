@@ -45,3 +45,5 @@ header_pages:
   - github.markdown
   - report.markdown
 google_analytics: UA-5530678-2
+plugins:
+  - jekyll-redirect-from

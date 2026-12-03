@@ -1,114 +1,75 @@
 ---
-title: KMS to KM2 Conversion Guide
+title: Creating a Keyboard in KeyMagic 3
 date: 2025-01-07 12:00:00 +06:30
+lang: en
+ref: docs/kms-to-km2-conversion
 ---
 
-# Converting KMS to KM2 Using KeyMagic Configurator
+KeyMagic 3 can build keyboards by itself. You don't need a separate editor or converter.
 
 ## Overview
 
 KeyMagic keyboards come in two formats:
 
-- **KMS Files** (.kms): Text-based keyboard scripts that define typing rules
-- **KM2 Files** (.km2): Compiled binary keyboards that KeyMagic uses
+- **KMS files** (.kms): text scripts that define the typing rules. This is what you write and edit.
+- **KM2 files** (.km2): compiled keyboards that KeyMagic loads. This is what you share and install.
 
-This guide shows how to convert KMS files to KM2 format using the KeyMagic Configurator.
+KeyMagic's **Create Keyboard** page turns a KMS script into a keyboard, lets you try it, and adds it to your keyboards.
 
-## Steps to Convert
+## Steps
 
-### Step 1: Open KeyMagic Configurator
+### Step 1: Open KeyMagic
 
-Launch KeyMagic 3 Configurator from:
-- **Windows**: Start Menu or system tray
-- **macOS**: Applications folder or Launchpad  
-- **Linux**: Application menu
+Open the KeyMagic app:
+- **Windows**: from the Start menu or the tray icon
+- **macOS**: from the Applications folder or Launchpad
+- **Linux**: from the application menu
 
 ### Step 2: Go to Create Keyboard
 
-Click **Create Keyboard** in the Developer Tools section (bottom of the left sidebar).
+Click **Create Keyboard** in the sidebar.
 
-![Create Keyboard Interface](/assets/screenshots/macos-kms-converter.png)
+### Step 3: Open a script
 
-### Step 3: Choose Your KMS File
+Do one of these:
+- Drop a `.kms` file anywhere on the page.
+- Click **Choose File…** and pick a `.kms` file.
+- Click **New from Template…** to start a new script from a template.
 
-Click the **Choose KMS File** button to browse and select your `.kms` script file.
+KeyMagic compiles the script straight away and shows whether it worked. If it didn't, it shows the error and the line it's on.
 
-Once selected:
-- The file name will appear below the button
-- The converter will validate the file
-- The action buttons will become enabled
+### Step 4: Try it
 
-### Step 4: Select an Action
+Type in the **Try it** field to see what your keyboard produces. You don't need to install it or switch input sources first.
 
-After selecting your KMS file, choose one of two options:
+### Step 5: Edit and save
 
-#### Convert to KM2
-- **Purpose**: Creates a KM2 file and saves it to your chosen location
-- **Steps**:
-  1. Click **Convert to KM2**
-  2. Choose where to save the file
-  3. The compiled KM2 file will be saved
-- **Use when**: You want to share the keyboard or keep the file for later
+Edit the script in any text editor. Each time you save, KeyMagic compiles it again and updates Try it, so you can see each change as you make it.
 
-#### Convert & Import  
-- **Purpose**: Creates a KM2 file and immediately adds it to KeyMagic
-- **Steps**:
-  1. Click **Convert & Import**
-  2. The keyboard is compiled and imported automatically
-  3. It appears in your Keyboards list ready to use
-- **Use when**: You want to start using the keyboard right away
+### Step 6: Install or save the keyboard
 
-## Understanding the Results
+- **Install and Try** adds the keyboard to your Keyboards list, ready to use. If it's already there, the button reads **Update and Try** and replaces it.
+- **Save .km2…** saves the compiled keyboard as a file, for sharing or keeping.
 
-### Successful Conversion
+Scripts you've opened are listed under **Recent Scripts**, so you can come back to them.
 
-When conversion succeeds:
-- ✅ A success message appears
-- The KM2 file is created
-- For "Convert & Import": The keyboard appears in your Keyboards list
+## When something goes wrong
 
-### Conversion Errors
+If a script doesn't compile, KeyMagic shows:
+- what went wrong
+- the line where it happened
 
-If conversion fails, you'll see:
-- ❌ An error message with details
-- The line number where the error occurred  
-- A description of what went wrong
+Common problems:
+- **Syntax errors**: a typo, a missing `+` between parts of a rule, or an unclosed quote
+- **Missing icon**: the file named in `@ICON` isn't next to the script
+- **Invalid Unicode**: a character code that isn't valid
 
-Common errors:
-- **Syntax error**: Check for typos in your KMS file
-- **Missing file**: Ensure referenced icons exist
-- **Invalid Unicode**: Verify character codes are correct
+## Platform note
 
-## What Happens During Conversion
+Create Keyboard works the same on Windows, macOS and Linux. A KM2 file made on one works on all of them, and with KeyMagic 2.
 
-The converter:
-1. Reads your KMS text file
-2. Validates all syntax and rules
-3. Compiles rules into optimized binary format
-4. Packages everything into a KM2 file
-5. Reports success or any errors found
+## Learning to write KMS files
 
-## Platform Note
-
-The converter works identically on Windows, macOS, and Linux. KM2 files created on any platform work on all others.
-
-## Quick Tips
-
-- Keep your original KMS files - you'll need them to make changes
-- The converter shows clear error messages if something goes wrong
-- Use "Convert & Import" for quick testing of your keyboards
-- Use "Convert to KM2" when preparing keyboards to share
-
-## Next Steps
-
-After converting:
-- **Test your keyboard**: Switch to it and try typing
-- **Check the Keyboards page**: Your imported keyboards appear there
-- **Make changes**: Edit the KMS file and convert again if needed
-
-## Learning to Write KMS Files
-
-If you're interested in creating or modifying KMS keyboard scripts:
-- **Example keyboards**: Browse existing KMS files at [github.com/thantthet/keymagic-keyboards](https://github.com/thantthet/keymagic-keyboards)
-- **Learn by example**: Study how existing keyboards implement their rules
-- **Start simple**: Modify an existing keyboard before creating one from scratch
+- **Format guide**: click **Format Guide** on the Create Keyboard page, or read the [KMS format guide](https://github.com/thantthet/keymagic-3/blob/master/docs/KMS_FORMAT.md).
+- **Example keyboards**: browse KMS files at [github.com/thantthet/keymagic-keyboards](https://github.com/thantthet/keymagic-keyboards).
+- **Start small**: changing an existing keyboard is the easiest way to begin.

@@ -441,3 +441,10 @@ blockquote {
   .hero h1 { font-size: 3rem; }
   .nav-links { display: none; }
 }
+
+/* Burmese pages: Outfit has no Myanmar glyphs, and Myanmar script needs more line height. */
+html:lang(my) {
+  --font-display: "Outfit", "Noto Sans Myanmar", "Myanmar Text", "Myanmar Sangam MN", system-ui, sans-serif;
+}
+html:lang(my) .content-body { line-height: 2; }
+html:lang(my) h1, html:lang(my) h2, html:lang(my) h3 { line-height: 1.6; }

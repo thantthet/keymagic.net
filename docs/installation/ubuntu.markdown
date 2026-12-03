@@ -1,6 +1,10 @@
 ---
 title: Installation on Ubuntu
 date: 2019-03-01 17:23:00 +06:30
+lang: en
+ref: docs/installation/ubuntu
+redirect_from:
+  - /installation/ubuntu/
 ---
 
 ## Quick Install
@@ -30,11 +34,10 @@ sudo apt update
 sudo apt install keymagic3
 ```
 
-## Post-Installation
+## After installing
 
-- Restart IBus: `ibus restart`
-- Log out and log back in
-- Add KeyMagic in your system input method settings
+1. Log out and back in, so IBus finds KeyMagic.
+2. Add KeyMagic as an input source and switch to it. See [Getting Started](/docs/getting-started).
 
 ## System Requirements
 

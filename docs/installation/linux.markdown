@@ -1,6 +1,10 @@
 ---
 title: Installation on Linux
 date: 2019-03-01 17:23:00 +06:30
+lang: en
+ref: docs/installation/linux
+redirect_from:
+  - /installation/linux/
 ---
 
 ## Quick Install (All Distributions)
@@ -47,7 +51,7 @@ sudo dnf install keymagic3
 
 ## Build from Source
 
-For distributions not covered above, you can build KeyMagic 3 from source:
+For distributions not covered above, you can build KeyMagic 3 from source. You need Rust, a C compiler, `make`, `pkg-config`, and the IBus and GLib development packages.
 
 1. Download the source code from the [KeyMagic 3 releases page](https://github.com/thantthet/keymagic-3/releases)
 
@@ -68,18 +72,10 @@ make
 sudo make install
 ```
 
-## Post-Installation
+## After installing
 
-After installation, complete the setup:
-
-1. Restart IBus:
-```bash
-ibus restart
-```
-
-2. Log out and log back in to your session
-
-3. Add KeyMagic in your system input method settings
+1. Log out and back in, so IBus finds KeyMagic.
+2. Add KeyMagic as an input source and switch to it. See [Getting Started](/docs/getting-started).
 
 ## System Requirements
 
