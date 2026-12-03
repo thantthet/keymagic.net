@@ -32,3 +32,14 @@ installation_platforms:
   - name: Linux
     icon: fab fa-linux
     url: /docs/installation/linux
+
+getting_started_platforms:
+  - name: Windows
+    icon: fab fa-windows
+    url: /docs/getting-started/windows
+  - name: macOS
+    icon: fab fa-apple
+    url: /docs/getting-started/macos
+  - name: Linux
+    icon: fab fa-linux
+    url: /docs/getting-started/linux

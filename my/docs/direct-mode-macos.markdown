@@ -38,6 +38,8 @@ Windows မှာကဲ့သို့ပင် အက်ပ်အားလု�
 
 အက်ပ်တစ်ခုကို Direct mode သို့ ပြန်ပြောင်းလိုပါက စာရင်းထဲရှိ ၎င်း၏ဘေးမှ **×** ကို နှိပ်ပါ။
 
+{% include mockups/app-composition-list.html os="macos" caption="KeyMagic အက်ပ်တွင်: Settings → Typing → + Add App…" %}
+
 ## အက်ပ်တစ်ခု၏ bundle ID ကို ရှာဖွေခြင်း
 
 အက်ပ်ကို ဖွင့်မထားသည့်အခါမှသာ ဤနည်းလမ်းကို အသုံးပြုရန် လိုအပ်ပါသည်။

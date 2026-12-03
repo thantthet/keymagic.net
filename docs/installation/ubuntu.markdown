@@ -37,7 +37,7 @@ sudo apt install keymagic3
 ## After installing
 
 1. Log out and back in, so IBus finds KeyMagic.
-2. Add KeyMagic as an input source and switch to it. See [Getting Started](/docs/getting-started).
+2. Add KeyMagic as an input source and switch to it. See [Getting Started](/docs/getting-started/linux).
 
 ## System Requirements
 

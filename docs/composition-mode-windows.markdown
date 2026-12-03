@@ -32,6 +32,8 @@ To move an app back to direct mode, click the **×** next to it in the list.
 
 The change applies the next time you start typing in that app. If it doesn't, restart the app.
 
+{% include mockups/app-composition-list.html os="windows" caption="In the KeyMagic app: Settings → Typing → + Add App…" %}
+
 ## Finding an app's program file name
 
 You only need this when the app isn't running. Open Task Manager, go to the **Details** tab and look in the **Name** column, for example `EXCEL.EXE` or `notepad.exe`.

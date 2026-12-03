@@ -1,0 +1,22 @@
+<figure class="ill ill-tall" role="img" aria-label="KeyMagic app, Settings: under Typing, + Add App… adds an app to the composition mode list">
+<div class="ill-window" style="left:16px;top:16px;right:16px;bottom:16px">
+<div class="ill-titlebar">{% if include.os == "macos" %}<span class="ill-lights"><i></i><i></i><i></i></span>{% else %}<img class="ill-logo" src="/assets/img/keymagic-logo.png" alt=""><span class="ill-wintitle">KeyMagic</span><span class="ill-winbtns"><span>—</span><span>☐</span><span>✕</span></span>{% endif %}</div>
+<div class="ill-body">
+<div class="ill-side"><span class="ill-ph block" style="width:70px"></span><span class="on">Settings</span><span class="ill-ph block" style="width:50px"></span></div>
+<div class="ill-main">
+<div class="ill-heading">Settings</div>
+<div class="ill-section">Typing</div>
+<div class="ill-card">
+<div class="ill-row"><span>Underline composing text in these apps</span><span class="ill-spacer"></span><span class="ill-btn ill-focus">+ Add App…</span></div>
+{% if include.os == "macos" %}
+<div class="ill-row"><span class="ill-ph icon" style="width:16px"></span><span>Terminal</span><span class="ill-id">com.apple.Terminal</span><span class="ill-x">×</span></div>
+<div class="ill-row"><span class="ill-ph icon" style="width:16px"></span><span>iTerm</span><span class="ill-id">com.googlecode.iterm2</span><span class="ill-x">×</span></div>
+{% else %}
+<div class="ill-row"><span class="ill-ph icon" style="width:16px"></span><span>Excel</span><span class="ill-id">EXCEL.EXE</span><span class="ill-x">×</span></div>
+{% endif %}
+</div>
+</div>
+</div>
+</div>
+</figure>
+{% if include.caption %}<p class="ill-caption">{{ include.caption }}</p>{% endif %}

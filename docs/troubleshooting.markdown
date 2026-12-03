@@ -24,7 +24,7 @@ ref: docs/troubleshooting
 1. Open the KeyMagic app and go to **Settings**. Under **Input Method**, check the status.
 2. If it says **Not installed** or **Update available**, click **Install** or **Update**. If it's installed but typing doesn't work, click **Reinstall**.
 3. Quit and reopen the app you're typing in. Apps that were open while the input method was installed or updated may not use it until they restart. Logging out and back in also works.
-4. Make sure KeyMagic is added in **System Settings → Keyboard → Text Input** and selected in the input menu. See [Getting Started](/docs/getting-started).
+4. Make sure KeyMagic is added in **System Settings → Keyboard → Text Input** and selected in the input menu. See [Getting Started on macOS](/docs/getting-started/macos).
 
 ### Text comes out wrong in one app
 

@@ -35,6 +35,8 @@ Installer ကို မဖွင့်မီ စစ်ဆေးရန်-
 
 Installer ကို ဖွင့်သည့်အခါ Windows ၏ ခွင့်ပြုချက်တောင်းခံသည့် ဝင်းဒိုးတွင် **Verified publisher: SignPath Foundation** ဟု ပြသရပါမည်။ အကယ်၍ **Unknown publisher** ဟု ပြသနေပါက ဆက်လက်လုပ်ဆောင်ခြင်း မပြုပါနှင့်။
 
+{% include mockups/windows-digital-signatures.html caption="installer ဖိုင်၏ Properties → Digital Signatures တက်ဘ်တွင် SignPath Foundation ကို ဖော်ပြထားရပါမည်။" %}
+
 ## macOS <i class="fab fa-apple"></i>
 
 macOS အတွက် KeyMagic ကို **Big IMPACT Media Company Limited (4M4NDB57J9)** ၏ Apple Developer ID ဖြင့် လက်မှတ်ရေးထိုးထားပြီး Apple မှ တရားဝင် အတည်ပြု (notarize) ထားပါသည်။ အက်ပ်ကို ပထမဆုံးအကြိမ် ဖွင့်သည့်အခါ macOS က ယင်းကို စစ်ဆေးပေးမည်ဖြစ်ပြီး ပြောင်းလဲပြင်ဆင်ထားသော ဖိုင်ဖြစ်ပါက ဖွင့်ခွင့်ပြုမည် မဟုတ်ပါ။

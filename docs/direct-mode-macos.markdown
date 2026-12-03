@@ -38,6 +38,8 @@ The change takes effect the next time you switch to that app. You don't need to 
 
 To move an app back to direct mode, click the **×** next to it in the list.
 
+{% include mockups/app-composition-list.html os="macos" caption="In the KeyMagic app: Settings → Typing → + Add App…" %}
+
 ## Finding an app's bundle ID
 
 You only need this when the app isn't running.

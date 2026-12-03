@@ -35,6 +35,8 @@ To check the installer before you run it:
 
 When you run the installer, the Windows permission prompt should show **Verified publisher: SignPath Foundation**. If it says **Unknown publisher**, don't continue.
 
+{% include mockups/windows-digital-signatures.html caption="The installer's Properties → Digital Signatures tab should list SignPath Foundation." %}
+
 ## macOS <i class="fab fa-apple"></i>
 
 KeyMagic for macOS is signed with the Apple Developer ID of **Big IMPACT Media Company Limited (4M4NDB57J9)** and notarized by Apple. macOS checks this when you first open the app, and won't open a copy that has been changed.
