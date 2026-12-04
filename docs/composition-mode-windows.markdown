@@ -20,6 +20,8 @@ Direct mode is the default for all apps except Microsoft Excel, which uses compo
 
 Try composition mode for an app if typing there goes wrong in direct mode, for example characters are duplicated, the caret jumps, or text disappears.
 
+Don't use composition mode for Discord: its message box can stop taking input. See [Typing in Discord goes wrong](/docs/troubleshooting#discord).
+
 ## Adding an app to composition mode
 
 1. Open the KeyMagic app from the Start menu, or right-click the tray icon and choose **Settings...**.

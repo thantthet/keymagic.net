@@ -49,6 +49,16 @@ The icon only shows while KeyMagic is the selected input method. Press **Win + S
 
 Some apps work better in composition mode. See [Direct and Composition Mode on Windows](/docs/composition-mode-windows).
 
+### Typing in Discord goes wrong {#discord}
+
+This is a known limitation on Windows. Many keyboards change characters you've already typed, for example ZawCode when you type ေ before its consonant. KeyMagic makes those changes by deleting a character or two and typing the new ones, but Discord's message box deletes several characters at a time, so letters can go missing. In composition mode it's worse: the message box can stop taking input altogether.
+
+- Keep Discord in direct mode. If it's in the composition mode list, remove it (**Settings → Typing**).
+- If the message box stops taking input, restart Discord.
+- For longer messages, type in another app, such as Notepad, and paste the text into Discord.
+
+Discord on macOS isn't affected.
+
 ## Linux <i class="fab fa-linux"></i>
 
 ### KeyMagic isn't in GNOME's Add Input Source list
