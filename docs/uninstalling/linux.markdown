@@ -13,7 +13,12 @@ Then remove the package:
 
 - **Debian/Ubuntu:** `sudo apt remove keymagic3`
 - **Fedora/RHEL/CentOS:** `sudo dnf remove keymagic3`
-- **Built from source:** `sudo make uninstall`, in the same folder you installed from
+- **Built from source:** in the `keymagic-3` source folder, run:
+  ```bash
+  sudo make -C keymagic-ibus uninstall
+  sudo rm /usr/bin/keymagic3-gui /usr/share/applications/keymagic3.desktop /usr/share/icons/hicolor/256x256/apps/keymagic3.png
+  sudo rm -r /usr/share/keymagic3
+  ```
 
 If you won't install it again, remove KeyMagic's package repository too:
 

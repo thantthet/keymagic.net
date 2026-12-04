@@ -13,7 +13,12 @@ ref: docs/uninstalling/linux
 
 - **Debian/Ubuntu:** `sudo apt remove keymagic3`
 - **Fedora/RHEL/CentOS:** `sudo dnf remove keymagic3`
-- **Source မှ တည်ဆောက်ထားပါက:** သင်ထည့်သွင်းခဲ့သည့် ဖိုဒါထဲတွင်ပင် `sudo make uninstall` ကို run ပါ
+- **Source မှ တည်ဆောက်ထားပါက:** `keymagic-3` source ဖိုဒါထဲတွင် အောက်ပါအတိုင်း run ပါ:
+  ```bash
+  sudo make -C keymagic-ibus uninstall
+  sudo rm /usr/bin/keymagic3-gui /usr/share/applications/keymagic3.desktop /usr/share/icons/hicolor/256x256/apps/keymagic3.png
+  sudo rm -r /usr/share/keymagic3
+  ```
 
 နောက်ထပ် ပြန်လည်ထည့်သွင်းရန် အစီအစဉ်မရှိပါက KeyMagic ၏ package repository ကိုပါ ဖယ်ရှားနိုင်ပါသည်-
 

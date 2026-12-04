@@ -51,26 +51,38 @@ sudo dnf install keymagic3
 
 ## Build from Source
 
-For distributions not covered above, you can build KeyMagic 3 from source. You need Rust, a C compiler, `make`, `pkg-config`, and the IBus and GLib development packages.
+For distributions not covered above, such as Arch Linux, you can build KeyMagic 3 from source. These are the same steps the release packages are built with.
 
-1. Download the source code from the [KeyMagic 3 releases page](https://github.com/thantthet/keymagic-3/releases)
-
-2. Extract the downloaded archive:
+1. Install the build tools and libraries: Rust, a C compiler, `make`, `git`, `pkg-config`, and the development packages for IBus, GLib, GTK 3, WebKitGTK 4.1, Ayatana AppIndicator, librsvg and OpenSSL. On Arch Linux:
 ```bash
-tar -xzf keymagic-3-*.tar.gz
-cd keymagic-3-*
+sudo pacman -S --needed base-devel git rust pkgconf ibus glib2 gtk3 webkit2gtk-4.1 libayatana-appindicator librsvg openssl
 ```
 
-3. Navigate to the keymagic-ibus directory:
+2. Get the source code of the latest release. Replace `v1.2.0` with the newest version on the [releases page](https://github.com/thantthet/keymagic-3/releases):
 ```bash
-cd keymagic-ibus
+git clone --depth 1 --branch v1.2.0 https://github.com/thantthet/keymagic-3.git
+cd keymagic-3
 ```
 
-4. Build and install:
+3. Build the engine, the IBus input method and the KeyMagic app:
 ```bash
-make
-sudo make install
+cargo build -p keymagic-core --release
+make -C keymagic-ibus release
+(cd keymagic-shared/gui/src-tauri && cargo build --release)
 ```
+
+4. Install them:
+```bash
+sudo make -C keymagic-ibus install
+sudo install -Dm755 target/release/keymagic-gui /usr/bin/keymagic3-gui
+sudo install -Dm644 keymagic-ibus/data/keymagic3.desktop /usr/share/applications/keymagic3.desktop
+sudo install -Dm644 keymagic-ibus/data/icon-256.png /usr/share/icons/hicolor/256x256/apps/keymagic3.png
+sudo install -Dm644 -t /usr/share/keymagic3/keyboards keyboards/bundled/*.km2
+```
+
+To update later, repeat steps 2 to 4 with the new version.
+
+On desktops other than GNOME, IBus may need to be set up as your input method first. See your distribution's IBus documentation, for example the [Arch Wiki's IBus page](https://wiki.archlinux.org/title/IBus).
 
 ## After installing
 

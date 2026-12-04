@@ -49,26 +49,38 @@ sudo dnf install keymagic3
 
 ## Source မှ တည်ဆောက်ထည့်သွင်းခြင်း
 
-အထက်တွင် မပါဝင်သော distribution များအတွက် KeyMagic 3 ကို source မှ တည်ဆောက် (build) ထည့်သွင်းနိုင်ပါသည်။ ထိုသို့ပြုလုပ်ရန် Rust၊ C compiler၊ `make`၊ `pkg-config` နှင့် IBus နှင့် GLib development package များ လိုအပ်ပါသည်။
+အထက်တွင် မပါဝင်သော Arch Linux ကဲ့သို့ distribution များအတွက် KeyMagic 3 ကို source မှ တည်ဆောက်နိုင်ပါသည်။ ဤအဆင့်များသည် release package များ တည်ဆောက်ရာတွင် အသုံးပြုသော အဆင့်များအတိုင်းပင် ဖြစ်ပါသည်။
 
-1. [KeyMagic 3 releases စာမျက်နှာ](https://github.com/thantthet/keymagic-3/releases) မှ source code ကို ဒေါင်းလုဒ်လုပ်ပါ
-
-2. ဒေါင်းလုဒ်လုပ်ထားသော archive ဖိုင်ကို ဖြည်ချပါ-
+1. တည်ဆောက်ရန် လိုအပ်သော tool များနှင့် library များကို ထည့်သွင်းပါ: Rust၊ C compiler၊ `make`၊ `git`၊ `pkg-config` နှင့် IBus၊ GLib၊ GTK 3၊ WebKitGTK 4.1၊ Ayatana AppIndicator၊ librsvg နှင့် OpenSSL တို့အတွက် development package များ ဖြစ်ပါသည်။ Arch Linux တွင်:
 ```bash
-tar -xzf keymagic-3-*.tar.gz
-cd keymagic-3-*
+sudo pacman -S --needed base-devel git rust pkgconf ibus glib2 gtk3 webkit2gtk-4.1 libayatana-appindicator librsvg openssl
 ```
 
-3. keymagic-ibus directory သို့ ဝင်ရောက်ပါ-
+2. နောက်ဆုံးထွက် release ၏ source code ကို ရယူပါ။ `v1.2.0` နေရာတွင် [releases စာမျက်နှာ](https://github.com/thantthet/keymagic-3/releases) ရှိ နောက်ဆုံးထွက် ဗားရှင်းကို အစားထိုးထည့်သွင်းပါ:
 ```bash
-cd keymagic-ibus
+git clone --depth 1 --branch v1.2.0 https://github.com/thantthet/keymagic-3.git
+cd keymagic-3
 ```
 
-4. Build လုပ်ပြီး ထည့်သွင်းပါ-
+3. engine၊ IBus input method နှင့် KeyMagic အက်ပ်တို့ကို တည်ဆောက်ပါ:
 ```bash
-make
-sudo make install
+cargo build -p keymagic-core --release
+make -C keymagic-ibus release
+(cd keymagic-shared/gui/src-tauri && cargo build --release)
 ```
+
+4. ၎င်းတို့ကို ထည့်သွင်းပါ:
+```bash
+sudo make -C keymagic-ibus install
+sudo install -Dm755 target/release/keymagic-gui /usr/bin/keymagic3-gui
+sudo install -Dm644 keymagic-ibus/data/keymagic3.desktop /usr/share/applications/keymagic3.desktop
+sudo install -Dm644 keymagic-ibus/data/icon-256.png /usr/share/icons/hicolor/256x256/apps/keymagic3.png
+sudo install -Dm644 -t /usr/share/keymagic3/keyboards keyboards/bundled/*.km2
+```
+
+နောက်ပိုင်းတွင် update ပြုလုပ်လိုပါက ဗားရှင်းအသစ်ဖြင့် အဆင့် 2 မှ 4 အထိ ထပ်မံပြုလုပ်ပါ။
+
+GNOME မဟုတ်သော အခြား desktop များတွင် IBus ကို သင့် input method အဖြစ် ဦးစွာ သတ်မှတ်ထားရန် လိုအပ်နိုင်ပါသည်။ သင့် distribution ၏ IBus လမ်းညွှန်ချက်ကို ကြည့်ရှုပါ — ဥပမာ [Arch Wiki ၏ IBus စာမျက်နှာ](https://wiki.archlinux.org/title/IBus)။
 
 ## ထည့်သွင်းပြီးနောက်
 
