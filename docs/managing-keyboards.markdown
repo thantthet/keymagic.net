@@ -40,6 +40,36 @@ A hotkey switches to a keyboard from any app.
 
 Some keyboards come with a default hotkey. In the same window, **Use default** puts it back and **No hotkey** removes it.
 
+### Next and previous keyboard
+
+You can also move through your keyboards with one shortcut. In **Settings → Hotkeys**, click **Change** next to **Next keyboard** or **Previous keyboard** and press the keys you want. Both are off until you set them.
+
+- A quick press switches to the next or previous keyboard, in the same order as your keyboard list.
+- Keep holding the modifier keys (such as Ctrl + Shift) to see the keyboard list. Each press moves to the next keyboard. Let go to stay on it, or press Esc to go back to the keyboard you started from.
+
+To stop the notice that shows the keyboard after a switch, turn off **Show the keyboard when switching** in the same section.
+
+### Windows' own switching shortcuts <i class="fab fa-windows" title="Windows only"></i> {#windows-switching-shortcuts}
+
+This part is for Windows only. Besides **Win + Space**, Windows has two older shortcuts that switch input:
+
+| Shortcut | What it switches |
+|---|---|
+| **Left Alt + Shift** | The input language, for example English to Burmese |
+| **Ctrl + Shift** | The keyboard within one language. KeyMagic 3 is one of these keyboards |
+
+If one of them gets in your way, for example Windows switches away from KeyMagic when you press a hotkey that starts with Ctrl + Shift, change it or turn it off:
+
+1. In the KeyMagic app, go to **Settings → Languages** and click **Open Windows input settings** under the language list. Windows' Text Services and Input Languages window opens on **Advanced Key Settings**.
+2. Select **Between input languages** and click **Change Key Sequence…**.
+3. Under **Switch Input Language** and **Switch Keyboard Layout**, choose the keys you want, or **Not Assigned** to turn that shortcut off. Click **OK** in both windows.
+
+You can reach the same window from Windows itself: **Settings → Time & language → Typing → Advanced keyboard settings → Input language hot keys** (on Windows 10, **Settings → Devices → Typing → Advanced keyboard settings**).
+
+{% include mockups/windows-key-sequence.html caption="Select Between input languages and click Change Key Sequence…, then choose the keys for each kind of switch, or Not Assigned to turn it off." %}
+
+Win + Space keeps working whatever you choose here.
+
 ## Viewing and printing a layout
 
 Next to **Layout**, click **Show layout** to see which key types what. Hold Shift to see the Shift layer, and click a key for details.

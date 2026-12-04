@@ -16,6 +16,7 @@ ref: docs/troubleshooting
 
 - Make sure the keyboard isn't disabled. Disabled keyboards don't respond to hotkeys.
 - Another app may use the same shortcut. Pick a different one: see [Hotkeys](/docs/managing-keyboards#hotkeys).
+- On Windows, Ctrl + Shift and Left Alt + Shift are Windows' own shortcuts for switching input. If Windows switches away from KeyMagic when you press your hotkey, change or turn them off: see [Windows' own switching shortcuts](/docs/managing-keyboards#windows-switching-shortcuts).
 
 ## macOS <i class="fab fa-apple"></i>
 

@@ -149,6 +149,10 @@
 .ill-table .ill-tr { display: grid; grid-template-columns: 1.6fr 1fr 1.6fr; gap: 8px; padding: 4px 8px; }
 .ill-table .ill-th { color: var(--ill-text-2); border-bottom: 1px solid var(--ill-separator); }
 
+/* Windows Change Key Sequence dialog */
+.ill-radio { width: 12px; height: 12px; flex: none; border-radius: 50%; border: 1px solid var(--ill-text-3); background: var(--ill-window); }
+.ill-radio.on { border: 4px solid var(--ill-accent); }
+
 @media (max-width: 560px) {
   .ill { font-size: 11px; }
   .ill-hide-narrow { display: none !important; }
