@@ -5,7 +5,7 @@ lang: en
 ref: docs/moving-from-keymagic-2
 ---
 
-KeyMagic 3 replaces KeyMagic 2 and kEditor on Windows, macOS and Linux. Your keyboards still work.
+KeyMagic 3 replaces KeyMagic 2 and kEditor on Windows, macOS and Linux. Your keyboards still work. To read why, see [Why KeyMagic 3?](/docs/why-keymagic-3).
 
 ## Your keyboards
 
@@ -24,7 +24,7 @@ You don't need kEditor any more. KeyMagic 3's **Create Keyboard** page opens a `
 
 | | KeyMagic 2 | KeyMagic 3 |
 |---|---|---|
-| How it types | Its own way on each system | Your system's input methods on every system: TSF on Windows, Input Method Kit on macOS, IBus on Linux |
+| How it types | Input Method Kit on macOS, IBus on Linux, and outside TSF on Windows | Your system's input methods on every system: TSF on Windows, Input Method Kit on macOS, IBus on Linux |
 | Switching | KeyMagic's hotkeys and menu | Your system's input switcher, plus KeyMagic's hotkeys and menu |
 | Creating keyboards | kEditor, Windows only | Built into the KeyMagic app on every system |
 

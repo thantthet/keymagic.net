@@ -45,6 +45,9 @@ Build your own keyboard in the KeyMagic app: open a KeyMagic script (.kms) or st
 
 ## Coming from KeyMagic 2
 
+#### [Why KeyMagic 3?](/docs/why-keymagic-3)
+Why KeyMagic 3 replaces KeyMagic 2: typing through TSF on Windows, one engine on every system, and the same tools everywhere.
+
 #### [Moving from KeyMagic 2](/docs/moving-from-keymagic-2)
 Your keyboards still work. What's different, and how to remove KeyMagic 2.
 

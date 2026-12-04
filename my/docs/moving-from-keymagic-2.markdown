@@ -5,7 +5,7 @@ lang: my
 ref: docs/moving-from-keymagic-2
 ---
 
-KeyMagic 3 သည် Windows၊ macOS နှင့် Linux တို့တွင် KeyMagic 2 နှင့် kEditor တို့နေရာ၌ အစားထိုးအသုံးပြုရန် ဖြစ်ပါသည်။ သင့်ကီးဘုတ်များကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။
+KeyMagic 3 သည် Windows၊ macOS နှင့် Linux တို့တွင် KeyMagic 2 နှင့် kEditor တို့နေရာ၌ အစားထိုးအသုံးပြုရန် ဖြစ်ပါသည်။ သင့်ကီးဘုတ်များကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။ အကြောင်းရင်းကို ဖတ်ရှုရန် [KeyMagic 3 ကို ဘာကြောင့် ဖန်တီးခဲ့သလဲ](/my/docs/why-keymagic-3) တွင် ကြည့်ရှုပါ။
 
 ## သင့်ကီးဘုတ်များ
 
@@ -24,7 +24,7 @@ kEditor ကို မလိုအပ်တော့ပါ။ KeyMagic 3 ၏ **Cr
 
 | | KeyMagic 2 | KeyMagic 3 |
 |---|---|---|
-| စာရိုက်သွင်းပုံ | စနစ်တစ်ခုချင်းစီတွင် ကိုယ်ပိုင်နည်းလမ်းဖြင့် အလုပ်လုပ်သည် | စနစ်တိုင်းတွင် သက်ဆိုင်ရာ system input method များကို အသုံးပြုသည်- Windows တွင် TSF၊ macOS တွင် Input Method Kit၊ Linux တွင် IBus |
+| စာရိုက်သွင်းပုံ | macOS တွင် Input Method Kit၊ Linux တွင် IBus နှင့် Windows တွင် TSF ပြင်ပမှ အလုပ်လုပ်ခြင်း | စနစ်တိုင်းတွင် သက်ဆိုင်ရာ system input method များကို အသုံးပြုသည်- Windows တွင် TSF၊ macOS တွင် Input Method Kit၊ Linux တွင် IBus |
 | ကီးဘုတ် ပြောင်းလဲခြင်း | KeyMagic ၏ hotkey များနှင့် မီနူး | သင့်စနစ်၏ input switcher အပြင် KeyMagic ၏ hotkey များနှင့် မီနူး |
 | ကီးဘုတ် ဖန်တီးခြင်း | kEditor (Windows တွင်သာ) | စနစ်တိုင်းရှိ KeyMagic အက်ပ်ထဲတွင် တစ်ပါတည်း ပါဝင်သည် |
 
