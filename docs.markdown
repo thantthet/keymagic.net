@@ -35,6 +35,9 @@ How the two modes work on Windows and how to switch an app to composition mode.
 #### [Keeping KeyMagic Up to Date](/docs/updates)
 How KeyMagic checks for updates, and how to install them.
 
+#### [Uninstalling KeyMagic](/docs/uninstalling)
+Remove KeyMagic 3 from Windows, macOS or Linux, and what happens to your keyboards and settings.
+
 ## Creating keyboards
 
 #### [Creating a Keyboard in KeyMagic 3](/docs/kms-to-km2-conversion)

@@ -25,3 +25,5 @@ Installer သည် KeyMagic ကို Windows ၏ input method များထ�
 KeyMagic ကို သတ်မှတ်ထားသော ဘာသာစကားများအောက်တွင် စာရင်းသွင်းထားပါသည်။ KeyMagic အက်ပ်ကို ဖွင့်၍ **Settings → Languages** သို့ သွားပြီး မိမိအသုံးပြုသည့် ဘာသာစကားကို ထည့်သွင်းပါ။
 
 နောက်ထပ် အကူအညီများကို [စတင်အသုံးပြုခြင်း](/my/docs/getting-started/windows) နှင့် [ပြဿနာများ ဖြေရှင်းခြင်း](/my/docs/troubleshooting) တို့တွင် ကြည့်ရှုနိုင်ပါသည်။
+
+နောက်ပိုင်းတွင် KeyMagic ကို ဖယ်ရှားလိုပါက [KeyMagic ကို ဖယ်ရှားခြင်း](/my/docs/uninstalling/windows) တွင် ကြည့်ရှုပါ။

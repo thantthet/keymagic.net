@@ -42,3 +42,5 @@ sudo apt install keymagic3
 - Ubuntu 20.04 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း
 - Debian 10 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း
 - ပံ့ပိုးပေးသည့် architecture များ: amd64, arm64
+
+နောက်ပိုင်းတွင် KeyMagic ကို ဖယ်ရှားလိုပါက [KeyMagic ကို ဖယ်ရှားခြင်း](/my/docs/uninstalling/linux) တွင် ကြည့်ရှုပါ။

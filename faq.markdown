@@ -35,6 +35,10 @@ Yes, in the KeyMagic app itself: go to **Create Keyboard**. See [Creating a Keyb
 
 Yes. Give each keyboard a hotkey on the Keyboards page. See [Hotkeys](/docs/managing-keyboards#hotkeys).
 
+### How do I uninstall KeyMagic 3?
+
+See [Uninstalling KeyMagic](/docs/uninstalling) for the steps on Windows, macOS and Linux. Your keyboards and settings are kept unless you delete them too.
+
 ### How do I update KeyMagic?
 
 KeyMagic checks once a day and tells you when there's a new version. See [Keeping KeyMagic Up to Date](/docs/updates).

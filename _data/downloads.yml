@@ -22,6 +22,17 @@ installation_platforms:
     icon: fab fa-linux
     url: /docs/installation/linux
 
+uninstalling_platforms:
+  - name: Windows
+    icon: fab fa-windows
+    url: /docs/uninstalling/windows
+  - name: macOS
+    icon: fab fa-apple
+    url: /docs/uninstalling/macos
+  - name: Linux
+    icon: fab fa-linux
+    url: /docs/uninstalling/linux
+
 getting_started_platforms:
   - name: Windows
     icon: fab fa-windows

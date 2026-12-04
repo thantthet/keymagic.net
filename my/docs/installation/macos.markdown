@@ -18,3 +18,5 @@ KeyMagic 3 သည် macOS 10.15 နှင့်အထက်တွင် Apple s
 KeyMagic ဖြင့် စာရိုက်ရန် menu bar ရှိ input menu မှ **KeyMagic3** ကို ရွေးချယ်ပါ၊ သို့မဟုတ် input source များအကြား ပြောင်းလဲရန် **⌃ Space** ကို နှိပ်ပါ။ ကီးဘုတ်များနှင့် ဖြတ်လမ်းခလုတ် (hotkey) များ ရွေးချယ်သတ်မှတ်နည်းအတွက် [စတင်အသုံးပြုခြင်း](/my/docs/getting-started) တွင် ကြည့်ရှုပါ။
 
 KeyMagic ပေါ်မလာပါက သို့မဟုတ် စာရိုက်၍မရပါက [ပြဿနာဖြေရှင်းခြင်း](/my/docs/troubleshooting) တွင် ကြည့်ရှုပါ။
+
+နောက်ပိုင်းတွင် KeyMagic ကို ဖယ်ရှားလိုပါက [KeyMagic ကို ဖယ်ရှားခြင်း](/my/docs/uninstalling/macos) တွင် ကြည့်ရှုပါ။

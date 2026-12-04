@@ -21,7 +21,8 @@ layout: default
 
   {%- assign tab_list = nil -%}
   {%- if page.ref contains "docs/installation/" -%}{%- assign tab_list = site.data.downloads.installation_platforms -%}
-  {%- elsif page.ref contains "docs/getting-started/" -%}{%- assign tab_list = site.data.downloads.getting_started_platforms -%}{%- endif -%}
+  {%- elsif page.ref contains "docs/getting-started/" -%}{%- assign tab_list = site.data.downloads.getting_started_platforms -%}
+  {%- elsif page.ref contains "docs/uninstalling/" -%}{%- assign tab_list = site.data.downloads.uninstalling_platforms -%}{%- endif -%}
   {%- if tab_list -%}
   {%- if page.lang == "my" -%}{%- assign ibase = "/my" -%}{%- else -%}{%- assign ibase = "" -%}{%- endif -%}
   <nav class="install-tabs" aria-label="{% if page.lang == "my" %}စနစ် ရွေးချယ်ပါ{% else %}Choose your system{% endif %}">

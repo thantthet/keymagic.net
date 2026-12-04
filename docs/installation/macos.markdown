@@ -20,3 +20,5 @@ KeyMagic 3 runs on macOS 10.15 or later, on both Apple silicon and Intel Macs.
 To type with KeyMagic, choose **KeyMagic3** from the input menu in the menu bar, or press **⌃ Space** to move between input sources. See [Getting Started](/docs/getting-started) for choosing keyboards and hotkeys.
 
 If KeyMagic doesn't appear or doesn't type, see [Troubleshooting](/docs/troubleshooting).
+
+To remove KeyMagic later, see [Uninstalling KeyMagic](/docs/uninstalling/macos).

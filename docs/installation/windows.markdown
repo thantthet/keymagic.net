@@ -27,3 +27,5 @@ To switch to a keyboard from any app, give it a hotkey. See [Adding and Managing
 KeyMagic is listed under particular languages. Open the KeyMagic app, go to **Settings → Languages** and add the language you use.
 
 More help is in [Getting Started](/docs/getting-started/windows) and [Troubleshooting](/docs/troubleshooting).
+
+To remove KeyMagic later, see [Uninstalling KeyMagic](/docs/uninstalling/windows).

@@ -87,3 +87,5 @@ sudo make install
 ### ပံ့ပိုးပေးထားသော Architecture များ
 - amd64 / x86_64
 - arm64 / aarch64
+
+နောက်ပိုင်းတွင် KeyMagic ကို ဖယ်ရှားလိုပါက [KeyMagic ကို ဖယ်ရှားခြင်း](/my/docs/uninstalling/linux) တွင် ကြည့်ရှုပါ။
