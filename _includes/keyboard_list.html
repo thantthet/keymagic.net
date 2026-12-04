@@ -1,0 +1,71 @@
+{%- comment -%}
+  The keyboard collection, from _data/keyboards.json (tools/fetch_keyboards.py).
+{%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.keyboards_text[lang] | default: site.data.keyboards_text.en -%}
+{%- assign kb = site.data.keyboards -%}
+{%- capture downloads_url %}{{ t.prefix }}/downloads{% endcapture -%}
+
+<section class="kb-callout">
+  <div class="kb-callout-icon" aria-hidden="true"><i class="fas fa-store"></i></div>
+  <div>
+    <h2>{{ t.app_title }}</h2>
+    <p>{{ t.app_body }}</p>
+    <p class="kb-small">{{ t.app_needs | replace: "%downloads%", downloads_url }}</p>
+  </div>
+</section>
+
+<p class="kb-count mono">{{ t.count | replace: "%count%", kb.count }}</p>
+
+{%- for group in kb.languages %}
+<section class="kb-group" aria-labelledby="kb-{{ group.code }}">
+  <h2 id="kb-{{ group.code }}">{% if lang == "my" %}{{ group.my }}{% else %}{{ group.en }}{% endif %}</h2>
+  <ul class="kb-grid">
+    {%- for k in group.keyboards %}
+    <li class="kb-card">
+      <div class="kb-icon" aria-hidden="true">
+        {%- if k.icon %}<img src="{{ k.icon }}" alt="" width="40" height="40" loading="lazy">{% else %}<i class="fas fa-keyboard"></i>{% endif -%}
+      </div>
+      <div class="kb-body">
+        <h3>{{ k.name }}</h3>
+        {%- if k.official %}<span class="kb-badge">{{ t.maintained }}</span>{% endif %}
+        {%- if k.description != "" %}<p class="kb-desc" lang="en">{{ k.description }}</p>{% endif %}
+        <p class="kb-meta">{{ t.by | replace: "%author%", k.author }}</p>
+        <a href="{{ k.url }}" class="kb-download" download><i class="fas fa-download" aria-hidden="true"></i> {{ t.download }} <span class="mono">· {{ k.size | divided_by: 1024.0 | round: 1 }} KB</span></a>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
+
+<h2 class="kb-section">{{ t.manual_title }}</h2>
+<p>{{ t.manual_body }}</p>
+
+<h2 class="kb-section">{{ t.share_title }}</h2>
+<p>{{ t.share_body }}</p>
+<p>{{ t.source }}</p>
+
+<style>
+  .kb-callout { display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem 1.75rem; margin-bottom: 2.5rem; border: 1px solid var(--surface-border); border-radius: 16px; background: var(--surface-color); }
+  .kb-callout h2 { margin: 0 0 0.5rem !important; font-size: 1.15rem !important; }
+  .kb-callout p { margin-bottom: 0.75rem !important; }
+  .kb-callout p:last-child { margin-bottom: 0 !important; }
+  .kb-callout-icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--accent-color); color: #fff; font-size: 1.25rem; }
+  .kb-small { font-size: 0.95rem; }
+  .kb-count { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); margin-bottom: 0 !important; }
+  .kb-group h2 { margin-top: 1.75rem !important; margin-bottom: 0.75rem; font-size: 1.2rem !important; }
+  .kb-grid { list-style: none; padding: 0 !important; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+  .kb-card { display: flex; gap: 1rem; margin: 0 !important; padding: 1.1rem 1.25rem; border: 1px solid var(--surface-border); border-radius: 14px; background: var(--surface-color); }
+  .kb-icon { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; background: var(--bg-color); color: var(--text-secondary); overflow: hidden; }
+  .kb-icon img { width: 40px; height: 40px; object-fit: contain; image-rendering: auto; }
+  .kb-body { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+  .kb-body h3 { margin: 0 !important; font-size: 1rem !important; line-height: 1.4; }
+  .kb-section { margin-top: 2.5rem !important; font-size: 1.4rem !important; }
+  .kb-badge { margin-top: 0.3rem; padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--accent-color); color: #fff; font-size: 0.72rem; font-weight: 600; }
+  .kb-desc { margin: 0.4rem 0 0 !important; font-size: 0.92rem; line-height: 1.5; }
+  .kb-meta { margin: 0.3rem 0 0 !important; font-size: 0.85rem; opacity: 0.85; }
+  .kb-download { margin-top: auto; padding-top: 0.6rem; font-size: 0.9rem; font-weight: 600; }
+  .kb-download .mono { font-weight: 400; opacity: 0.8; }
+  .content-body a.kb-download:hover { border-color: transparent; text-decoration: underline; }
+</style>

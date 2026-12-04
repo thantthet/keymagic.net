@@ -1,8 +1,10 @@
-name: Update release data
+name: Update release and keyboard data
 
-# Run this from the Actions tab after publishing a KeyMagic 3 release.
-# It refreshes _data/releases.json (versions, download links and release
-# notes) and redeploys the site if anything changed.
+# Run this from the Actions tab after publishing a KeyMagic 3 release, or
+# after the keyboard collection changes. It refreshes _data/releases.json
+# (versions, download links and release notes) and _data/keyboards.json (the
+# Keyboards page, from keymagic-keyboards' catalog.json), and redeploys the
+# site if anything changed.
 on:
   workflow_dispatch:
 
@@ -25,18 +27,21 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Fetch the keyboard collection
+        run: python3 tools/fetch_keyboards.py
+
       - name: Commit and redeploy if changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- _data/releases.json; then
-            echo "Release data is already up to date."
+          if git diff --quiet -- _data/releases.json _data/keyboards.json; then
+            echo "Release and keyboard data are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _data/releases.json
-          git commit -m "Update release data"
+          git add _data/releases.json _data/keyboards.json
+          git commit -m "Update release and keyboard data"
           git push
           # Pushes made with GITHUB_TOKEN don't start other workflows, so
           # start the Pages deploy directly.

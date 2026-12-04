@@ -13,9 +13,12 @@ The first time you open KeyMagic, the **Add Keyboards** window lists the keyboar
 
 ## Adding a keyboard
 
-1. Get a `.km2` file, for example from the [Keyboards](/keyboards) page.
-2. On the Keyboards page, click **Add**.
-3. Choose the `.km2` file.
+1. On the Keyboards page, click **Add**. **Browse Keyboards** opens with the keyboards in the [KeyMagic keyboard collection](/keyboards).
+2. Search, or pick a language, and click **Install** next to the keyboard you want. KeyMagic checks the file before it adds it.
+
+If you have a different copy of a keyboard, it shows **Replace**. Replacing it keeps the keyboard's hotkey and settings.
+
+To add a `.km2` file you already have, click **Add from File…** at the bottom of Browse Keyboards and choose the file.
 
 If it's your first keyboard, KeyMagic starts using it straight away.
 

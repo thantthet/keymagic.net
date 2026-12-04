@@ -1,0 +1,29 @@
+en:
+  prefix: ""
+  app_title: Install from the KeyMagic app
+  app_body: 'In KeyMagic 3, open the <strong>Keyboards</strong> page and click <strong>Add</strong>. <strong>Browse Keyboards</strong> lists every keyboard below. Search or pick a language, then click <strong>Install</strong>. KeyMagic checks each file before it adds it.'
+  app_needs: 'Browse Keyboards needs KeyMagic 3 version 1.1 or later. <a href="%downloads%" class="inline-link">Get the latest version</a>.'
+  count: "%count% keyboards"
+  maintained: Maintained by KeyMagic
+  by: "by %author%"
+  download: Download .km2
+  manual_title: Adding a downloaded keyboard
+  manual_body: 'In KeyMagic, open the <strong>Keyboards</strong> page, click <strong>Add</strong>, then <strong>Add from File…</strong> and choose the <code>.km2</code> file. Keyboard files work with both KeyMagic 2 and KeyMagic 3.'
+  share_title: Share your keyboard
+  share_body: 'Made a keyboard? <a href="https://github.com/thantthet/keymagic-keyboards#submitting-new-keyboard" class="inline-link">Submit it to the keyboard collection</a>. Once it is added, it appears here and in Browse Keyboards for everyone. To make one, see <a href="/docs/kms-to-km2-conversion" class="inline-link">Creating a Keyboard</a>.'
+  source: 'The keyboards and their source scripts are on <a href="https://github.com/thantthet/keymagic-keyboards" class="inline-link">GitHub</a>.'
+
+my:
+  prefix: "/my"
+  app_title: KeyMagic အက်ပ်မှ ထည့်သွင်းခြင်း
+  app_body: 'KeyMagic 3 တွင် <strong>Keyboards</strong> စာမျက်နှာကို ဖွင့်ပြီး <strong>Add</strong> ကို နှိပ်ပါ။ <strong>Browse Keyboards</strong> တွင် အောက်ပါ ကီးဘုတ်အားလုံးကို ပြသပေးပါသည်။ ရှာဖွေပါ သို့မဟုတ် ဘာသာစကားတစ်ခုကို ရွေးပြီး <strong>Install</strong> ကို နှိပ်ပါ။ KeyMagic သည် ဖိုင်တစ်ခုချင်းစီကို မထည့်မီ စစ်ဆေးပေးပါသည်။'
+  app_needs: 'Browse Keyboards ကို အသုံးပြုရန် KeyMagic 3 ဗားရှင်း 1.1 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်ပါသည်။ <a href="%downloads%" class="inline-link">နောက်ဆုံးဗားရှင်းကို ရယူပါ</a>။'
+  count: "ကီးဘုတ် %count% ခု"
+  maintained: KeyMagic မှ ထိန်းသိမ်းသည်
+  by: "%author%"
+  download: .km2 ဒေါင်းလုဒ်
+  manual_title: ဒေါင်းလုဒ်လုပ်ထားသော ကီးဘုတ်ကို ထည့်သွင်းခြင်း
+  manual_body: 'KeyMagic တွင် <strong>Keyboards</strong> စာမျက်နှာကို ဖွင့်ပြီး <strong>Add</strong> ကို နှိပ်ပါ၊ ထို့နောက် <strong>Add from File…</strong> ကို နှိပ်ပြီး <code>.km2</code> ဖိုင်ကို ရွေးပါ။ ကီးဘုတ်ဖိုင်များသည် KeyMagic 2 နှင့် KeyMagic 3 နှစ်ခုလုံးတွင် အသုံးပြုနိုင်ပါသည်။'
+  share_title: သင့်ကီးဘုတ်ကို မျှဝေပါ
+  share_body: 'ကီးဘုတ်တစ်ခု ဖန်တီးထားပါသလား။ <a href="https://github.com/thantthet/keymagic-keyboards#submitting-new-keyboard" class="inline-link">ကီးဘုတ်စုစည်းမှုသို့ တင်သွင်းပါ</a>။ ထည့်သွင်းပြီးသည်နှင့် ဤနေရာနှင့် Browse Keyboards တွင် လူတိုင်းအတွက် ပေါ်လာပါမည်။ ကီးဘုတ် ဖန်တီးနည်းအတွက် <a href="/my/docs/kms-to-km2-conversion" class="inline-link">ကီးဘုတ် ဖန်တီးခြင်း</a> ကို ကြည့်ပါ။'
+  source: 'ကီးဘုတ်များနှင့် ၎င်းတို့၏ source script များကို <a href="https://github.com/thantthet/keymagic-keyboards" class="inline-link">GitHub</a> တွင် ရယူနိုင်ပါသည်။'
