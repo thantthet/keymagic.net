@@ -2,6 +2,46 @@
   "repository": "https://github.com/thantthet/keymagic-3",
   "releases": [
     {
+      "tag": "v1.2.0",
+      "version": "1.2.0",
+      "title": "Type in Google Keep, Docs and Sheets on macOS",
+      "date": "2026-12-04T11:48:59Z",
+      "url": "https://github.com/thantthet/keymagic-3/releases/tag/v1.2.0",
+      "notes_html": "<p>Version 1.2 fixes typing on macOS in web editors that handle keys their own way: Google Keep, Google Docs and Google Sheets, in Chrome-based browsers such as Chrome and Brave, and in Safari.</p>\n<p><strong>macOS</strong></p>\n<ul>\n<li><strong>Google Keep</strong>: typing no longer leaves Latin letters (such as \"t\" for အ) in place of the Myanmar text, and corrections such as ၇က် to ရက် are applied.</li>\n<li><strong>Google Docs</strong>: Docs doesn't accept the edits KeyMagic normally makes, so KeyMagic notices this and switches Docs to composition mode, with the text underlined until it is committed. Docs works this way for a couple of minutes after you leave it, since it refocuses its input often.</li>\n<li><strong>Google Sheets</strong>: typing into a cell opens it for editing, including text that starts with an invisible character such as ZWNJ.</li>\n<li><strong>New setting: Type with key presses where needed</strong> (Settings → Typing, off by default)\n<ul>\n<li>In editors like Docs that don't accept KeyMagic's edits, KeyMagic sends real key presses instead of using composition mode, the way it already works on Windows. Text goes straight in, without an underline.</li>\n<li>It needs permission to control the keyboard. Turn on KeyMagic3-Server in System Settings → Privacy &amp; Security → Accessibility (Device Control and Data Access on macOS 27). KeyMagic never asks for this while you type. The setting shows when it isn't allowed yet, with a button that opens System Settings.</li>\n</ul>\n</li>\n<li>Text typed quickly, or typed just before you click elsewhere or switch apps, is no longer lost or doubled in these editors.</li>\n</ul>\n<p><strong>Known limitation</strong></p>\n<ul>\n<li>In Safari, spreadsheet grids that only start editing on a plain key press (such as jspreadsheet) need a double-click on the cell before you type. Google Sheets isn't affected.</li>\n</ul>\n<h3>Download</h3>\n<p>Get KeyMagic 1.2 for Windows, macOS or Linux from <a href=\"https://keymagic.net/downloads\" rel=\"nofollow\">keymagic.net/downloads</a>.</p>",
+      "files": {
+        "rpm_aarch64": {
+          "name": "keymagic3-1.2.0-1.aarch64.rpm",
+          "size": 5710029,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/keymagic3-1.2.0-1.aarch64.rpm"
+        },
+        "rpm_x86_64": {
+          "name": "keymagic3-1.2.0-1.x86_64.rpm",
+          "size": 4783205,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/keymagic3-1.2.0-1.x86_64.rpm"
+        },
+        "macos": {
+          "name": "KeyMagic3-1.2.0.dmg",
+          "size": 10038396,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/KeyMagic3-1.2.0.dmg"
+        },
+        "windows": {
+          "name": "KeyMagic3-Setup-1.2.0.exe",
+          "size": 7595072,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/KeyMagic3-Setup-1.2.0.exe"
+        },
+        "deb_amd64": {
+          "name": "keymagic3_1.2.0_amd64.deb",
+          "size": 4507040,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/keymagic3_1.2.0_amd64.deb"
+        },
+        "deb_arm64": {
+          "name": "keymagic3_1.2.0_arm64.deb",
+          "size": 4926224,
+          "url": "https://github.com/thantthet/keymagic-3/releases/download/v1.2.0/keymagic3_1.2.0_arm64.deb"
+        }
+      }
+    },
+    {
       "tag": "v1.1.0",
       "version": "1.1.0",
       "title": "Switch keyboards with a hotkey, and install keyboards from the collection",
