@@ -15,6 +15,10 @@ Some Windows apps only take Myanmar text correctly when the text is composed fir
 
 As a TSF input method, KeyMagic 3 is also listed with your other Windows input methods, and you can switch to it with Win + Space like any of them.
 
+### No more keylogger warnings
+
+To catch your key presses outside TSF, KeyMagic 2 watched the keyboard across the whole system. Keyloggers do the same, so some antivirus programs flagged KeyMagic 2 as one, even though it wasn't. KeyMagic 3 gets key presses from Windows through TSF, and only while you're typing with it, so it doesn't watch the keyboard and isn't mistaken for a keylogger.
+
 ## One engine on every system
 
 The part of KeyMagic that runs your keyboard's rules, the engine, is now the same code on Windows, macOS and Linux. A keyboard types the same text on every system, and a fix to the engine reaches all three at once.
