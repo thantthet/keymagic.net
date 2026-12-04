@@ -36,7 +36,7 @@ title: KeyMagic - Smart Complex Script IME
 <section class="container" style="padding: 6rem 0; border-top: 1px solid var(--surface-border);">
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
     <div>
-      <h2 style="font-size: 2.5rem;">One Tool, <br/>All Platforms.</h2>
+      <h2 style="font-size: 2rem;">One Tool, <br/>All Platforms.</h2>
       <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">
         KeyMagic is built to be truly cross-platform. Whether you are on the latest macOS, a Windows workstation, or a Linux setup, your typing experience remains consistent.
       </p>
