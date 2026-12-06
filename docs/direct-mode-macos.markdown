@@ -28,7 +28,7 @@ KeyMagic asks when it installs its input method, and the Keyboards page shows **
 2. In the request from macOS, click **Open System Settings**.
 3. Turn on **KeyMagic3-Server**. It's in **Privacy & Security → Device Control and Data Access** (**Accessibility** on older macOS).
 
-**Permission to type** in Settings shows **Allowed** a moment later. KeyMagic only asks when you click **Allow…**, never while you type.
+**Permission to type** in Settings shows **Allowed** a moment later.
 
 ## Which apps use composition mode
 

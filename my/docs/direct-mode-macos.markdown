@@ -28,7 +28,7 @@ KeyMagic သည် ၎င်း၏ input method ကို ထည့်သွင�
 2. macOS မှ တောင်းခံလာသည့် အကွက်တွင် **Open System Settings** ကို နှိပ်ပါ။
 3. **KeyMagic3-Server** ကို ဖွင့်ပေးပါ။ ၎င်းသည် **Privacy & Security → Device Control and Data Access** (macOS ဗားရှင်းအဟောင်းများတွင် **Accessibility**) အောက်တွင် ရှိပါသည်။
 
-ခဏအကြာတွင် Settings ထဲရှိ **Permission to type** တွင် **Allowed** ဟု ပြသလာပါမည်။ KeyMagic သည် သင် **Allow…** ကို နှိပ်သည့်အခါမှသာ ခွင့်ပြုချက်တောင်းခံမည်ဖြစ်ပြီး စာရိုက်နေစဉ် ဘယ်သောအခါမှ မတောင်းခံပါ။
+ခဏအကြာတွင် Settings ထဲရှိ **Permission to type** တွင် **Allowed** ဟု ပြသလာပါမည်။
 
 ## မည်သည့်အက်ပ်များတွင် Composition mode ကို အသုံးပြုသနည်း
 
