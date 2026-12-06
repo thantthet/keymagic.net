@@ -64,15 +64,12 @@ The icon only shows while KeyMagic is the selected input method. Press **Win + S
 
 Some apps work better in composition mode. See [Direct and Composition Mode on Windows](/docs/composition-mode-windows).
 
-### Typing in Discord goes wrong {#discord}
+### Typing in Discord {#discord}
 
-This is a known limitation on Windows. Many keyboards change characters you've already typed, for example ZawCode when you type ေ before its consonant. KeyMagic makes those changes by deleting a character or two and typing the new ones, but Discord's message box deletes several characters at a time, so letters can go missing. In composition mode it's worse: the message box can stop taking input altogether.
+Many keyboards change characters you've already typed, for example ZawCode when you type ေ before its consonant. KeyMagic makes those changes by deleting a character or two and typing the new ones, but Discord's message box deletes a whole character cluster with each Backspace. KeyMagic notices this the first time it happens in a message box, puts back what was deleted, and from then on deletes the way the message box does. Other editors built like Discord's are handled the same way.
 
-- Keep Discord in direct mode. If it's in the composition mode list, remove it (**Settings → Typing**).
+- Keep Discord in direct mode. In composition mode, its message box can stop taking input. If Discord is in the composition mode list, remove it (**Settings → Typing**).
 - If the message box stops taking input, restart Discord.
-- For longer messages, type in another app, such as Notepad, and paste the text into Discord.
-
-Discord on macOS isn't affected.
 
 ## Linux <i class="fab fa-linux"></i>
 
