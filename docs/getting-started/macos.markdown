@@ -22,13 +22,23 @@ The KeyMagic app can open Keyboard settings for you: click **Open Keyboard Setti
 
 {% include mockups/macos-text-input.html caption="In System Settings → Keyboard: 1. click Edit… next to Input Sources, 2. click +, 3. search for KeyMagic, select KeyMagic3 and click Add." %}
 
-## 3. Switch to KeyMagic
+## 3. Let KeyMagic type
+
+KeyMagic types by sending key presses, which macOS has to allow. KeyMagic asks when it installs its input method, and the Keyboards page shows **Let KeyMagic type** until you allow it:
+
+1. Click **Allow…**.
+2. In the request from macOS, click **Open System Settings**.
+3. Turn on **KeyMagic3-Server**.
+
+Until you do, KeyMagic underlines the text as you type. See [Letting KeyMagic type](/docs/direct-mode-macos#allow).
+
+## 4. Switch to KeyMagic
 
 Choose **KeyMagic3** from the input menu in the menu bar, or press **⌃ Space** (or the **🌐** key).
 
 {% include mockups/macos-input-menu.html caption="macOS: choose KeyMagic3 from the input menu in the menu bar." %}
 
-## 4. Choose a keyboard
+## 5. Choose a keyboard
 
 KeyMagic types with the keyboard marked **In use** on the Keyboards page. You can switch keyboards:
 

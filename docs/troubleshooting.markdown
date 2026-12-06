@@ -23,7 +23,7 @@ ref: docs/troubleshooting
 Some web spreadsheets, such as ones built with jspreadsheet, start editing a cell only when you press a key on it. While a cell is only selected, there's no text field for KeyMagic to type into, so the cell can start with the plain letter, for example "a" where ZawCode types ‌ေ.
 
 - **Windows:** KeyMagic corrects that letter itself.
-- **macOS:** KeyMagic corrects it when it has Accessibility access, the access the **Type with key presses where needed** setting asks for (**Settings → Typing**). To correct it, KeyMagic notes the keys you press only while nothing that takes text has focus, and keeps just the last few for a moment. Without that access, double-click the cell or press Return before you type.
+- **macOS:** KeyMagic corrects it when you've let it type (see [Letting KeyMagic type](/docs/direct-mode-macos#allow)). To correct it, KeyMagic notes the keys you press only while nothing that takes text has focus, and keeps just the last few for a moment. Without that access, double-click the cell or press Return before you type.
 
 Google Sheets isn't affected.
 
@@ -39,6 +39,12 @@ Google Sheets isn't affected.
 ### Text comes out wrong in one app
 
 Characters are duplicated, or the caret jumps. Try composition mode for that app: see [Direct and Composition Mode on macOS](/docs/direct-mode-macos).
+
+### Text is underlined in every app {#underlined}
+
+KeyMagic hasn't been allowed to send key presses yet, so it uses composition mode everywhere. Open the KeyMagic app and click **Allow…** on the Keyboards page, or in **Settings → Input Method** next to **Permission to type**, and turn on **KeyMagic3-Server**. See [Letting KeyMagic type](/docs/direct-mode-macos#allow).
+
+If **KeyMagic3-Server** is already on but Settings still says **Not allowed**, turn it off and on again, or click **Reinstall** under **Input Method**.
 
 ### KeyMagic's input menu has no keyboards
 
