@@ -18,6 +18,15 @@ ref: docs/troubleshooting
 - Another app may use the same shortcut. Pick a different one: see [Hotkeys](/docs/managing-keyboards#hotkeys).
 - On Windows, Ctrl + Shift and Left Alt + Shift are Windows' own shortcuts for switching input. If Windows switches away from KeyMagic when you press your hotkey, change or turn them off: see [Windows' own switching shortcuts](/docs/managing-keyboards#windows-switching-shortcuts).
 
+### The first letter in a spreadsheet cell stays a Latin letter {#spreadsheet-cells}
+
+Some web spreadsheets, such as ones built with jspreadsheet, start editing a cell only when you press a key on it. While a cell is only selected, there's no text field for KeyMagic to type into, so the cell can start with the plain letter, for example "a" where ZawCode types ‌ေ.
+
+- **Windows:** KeyMagic corrects that letter itself.
+- **macOS:** KeyMagic corrects it when it has Accessibility access, the access the **Type with key presses where needed** setting asks for (**Settings → Typing**). To correct it, KeyMagic notes the keys you press only while nothing that takes text has focus, and keeps just the last few for a moment. Without that access, double-click the cell or press Return before you type.
+
+Google Sheets isn't affected.
+
 ## macOS <i class="fab fa-apple"></i>
 
 ### KeyMagic isn't in the list of input sources, or doesn't type at all
